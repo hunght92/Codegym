@@ -1,0 +1,34 @@
+{
+  "company": "Công ty TNHH Bán lẻ Sao Mai (giả lập)",
+  "currency": "VND",
+  "stores": [
+    {
+      "store_id": "ST01",
+      "name": "Cửa hàng Quận 1",
+      "city": "TP. Hồ Chí Minh",
+      "opened": "2019-03-15",
+      "area_m2": 220
+    },
+    {
+      "store_id": "ST02",
+      "name": "Cửa hàng Hoàn Kiếm",
+      "city": "Hà Nội",
+      "opened": "2019-08-01",
+      "area_m2": 180
+    },
+    {
+      "store_id": "ST03",
+      "name": "Cửa hàng Hải Châu",
+      "city": "Đà Nẵng",
+      "opened": "2020-11-20",
+      "area_m2": 150
+    },
+    {
+      "store_id": "ST04",
+      "name": "Cửa hàng Ninh Kiều",
+      "city": "Cần Thơ",
+      "opened": "2022-05-10",
+      "area_m2": 120
+    }
+  ]
+}

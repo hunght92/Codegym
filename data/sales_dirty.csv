@@ -1,0 +1,826 @@
+order_id,order_date,customer_id,city,product_name,category,quantity,unit_price,discount,channel,status
+DH002323,14/10/2023,C0371,HN,Áo kiểu nữ,Thời trang,2,299.000đ,20%,Website,Hoàn thành
+DH005295,22/08/2024,C0861,,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0%,,Đã hủy
+DH005034,27/07/2024,C0288,TP. Hồ Chí Minh,Bộ dao 5 món,Gia dụng,2,450000,0.05,Website,Hoàn thành
+DH004918,2024-07-12,C1195,TP. Hồ Chí Minh,Nồi cơm điện 1.8L,Gia dụng,5,1190000,0.0,Cửa hàng,Hoàn thành
+DH004357,2024-05-11,C0021,TP. Hồ Chí Minh,Máy hút bụi cầm tay,Gia dụng,1,1590000,0.0,Website,Hoàn thành
+DH000474,17/02/2023,C0035, hà nội,Sổ tay A5,Sách & Văn phòng phẩm,3,45.000đ,0.0,App,Đã hủy
+DH003294,2024-01-27,C0290,Đà Nẵng,Ốp lưng,Điện tử,1,120.000đ,20%,Sàn TMĐT,Hoàn thành
+DH005767,2024-10-10,C0992,Ho Chi Minh,Máy hút bụi cầm tay,Gia dụng,1,"1,590,000 VND",0.1,Cửa hàng,Hoàn thành
+DH002154,2023-09-27,C0127,Ha Noi,Cáp USB-C,Điện tử,1,90000,0%,Website,Hoàn thành
+DH002594,2023-11-13,C0895,Quảng Ninh,Chân váy,Thời trang,,329000,0.15,Sàn TMĐT,Hoàn thành
+DH006368,2024-12-06,C1161, hà nội,Cáp USB-C,Điện tử,5,90000,0.0,Website,Hoàn thành
+DH003228,2024-01-20,C0077,Cần Thơ,Tai nghe không dây,Điện tử,1,"890,000 VND",0.0,Website,Hoàn thành
+DH002789,2023-12-07,C1015,Da Nang,Cáp USB-C,Điện tử,3,90000,0.1,App,Hoàn thành
+DH000645,09/03/2023,C0437,,Áo sơ mi nam,Thời trang,1,359000,0.0,App,Hoàn thành
+DH004197,22/04/2024,C1149,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35000,0.0,Website,Hoàn thành
+DH005379,2024-08-31,C1180,Huế,Nồi chiên không dầu,Gia dụng,2,1.890.000đ,10%,App,Hoàn thành
+DH000743,2023-03-23,C1038,Bình Dương,Máy hút bụi cầm tay,Gia dụng,1,1.590.000đ,0.15,App,Hoàn thành
+DH005413,2024-09-04,C0951,TP. Hồ Chí Minh,Điện thoại A5,Điện tử,1,6490000,15%,Website,Hoàn thành
+DH000492,2023-02-19,C0998,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,4,69000,0.0,App,Đổi trả
+DH001296,02/06/2023,C1186,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,4,69000,0.0,Sàn TMĐT,Hoàn thành
+DH003169,2024-01-15,C0222,HCM,Quần jean nam,Thời trang,2,"499,000 VND",0.1,,Hoàn thành
+DH002982,27/12/2023,C1040,Ha Noi,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69000,0.05,,Hoàn thành
+DH004993,21/07/2024,C1146,Bình Dương,Dép quai ngang,Thời trang,2,159000,0.0,Website,Hoàn thành
+DH002081,2023-09-20,C0515,Bình Dương,Sách kỹ năng,Sách & Văn phòng phẩm,2,129000,0.0,Cửa hàng,Hoàn thành
+DH002723,29/11/2023,C0345,Đà Nẵng,Sổ tay A5,Sách & Văn phòng phẩm,3,45000,0.0,Website,Hoàn thành
+DH005598,24/09/2024,C0842,Nha Trang,Giày thể thao,Thời trang,4,890000,0.0,Sàn TMĐT,Hoàn thành
+DH001169,14/05/2023,C0635,Ho Chi Minh,  Áo thun nam ,Thời trang,3,199000,5%,App,Hoàn thành
+DH001522,2023-07-05,C0122,Hải Phòng,Sạc nhanh 33W,Điện tử,3,290000,15%,Website,Hoàn thành
+DH004647,12-06-2024,C0428,TP.HCM,Sách kỹ năng,Sách & Văn phòng phẩm,4,"129,000 VND",0%,Cửa hàng,Đã hủy
+DH004856,2024-07-05,C1119,Hà Nội,Nồi chiên không dầu,Gia dụng,4,1890000,0.15,Cửa hàng,Hoàn thành
+DH005187,2024-08-12,C0104,Hà Nội,Ốp lưng,Điện tử,1,120000,0.2,Sàn TMĐT,Hoàn thành
+DH000450,2023-02-14,C1154,Nha Trang,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0.0,App,Đã hủy
+DH003582,2024-02-15,C0487,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0%,App,Hoàn thành
+DH001199,2023-05-17,C0181,Nha Trang,Cây lau nhà xoay,Gia dụng,1,350.000đ,0.15,Sàn TMĐT,Hoàn thành
+DH001054,2023-04-30,C1112,TP. Hồ Chí Minh,Giày thể thao,Thời trang,1,890000,0.0,,Hoàn thành
+DH000900,2023-04-11,C1123,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,2,129000,0.05,App,Hoàn thành
+DH001813,2023-08-19,C0696,Bình Dương,Máy xay sinh tố,Gia dụng,2,790.000đ,10%,,Hoàn thành
+DH004256,29/04/2024,C0979,Nha Trang,  Áo thun nam ,Thời trang,5,199000,0%,Sàn TMĐT,Hoàn thành
+DH001294,01-06-2023,C0806,HN,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.0,Website,Hoàn thành
+DH006630,2024-12-29,C0172,,Tai nghe không dây,Điện tử,2,890000,0.0,App,Hoàn thành
+DH000287,2023-01-25,C0852,Bình Dương,Sổ tay A5,Sách & Văn phòng phẩm,4,45000,0.2,Cửa hàng,Hoàn thành
+DH000636,2023-03-08,C1195,TP. Hồ Chí Minh,Chuột không dây,Điện tử,2,250.000đ,0.05,Sàn TMĐT,Đổi trả
+DH000551,2023-02-26,C0619,Hà Nội,Nồi cơm điện 1.8L,Gia dụng,2,1190000,0.0,App,Hoàn thành
+DH003896,2024-03-18,C0290,Đà Nẵng,Cáp USB-C,Điện tử,3,90000,0%,Sàn TMĐT,Hoàn thành
+DH000959,18-04-2023,C0703,Da Nang,Truyện thiếu nhi,Sách & Văn phòng phẩm,5,69.000đ,0%,App,Hoàn thành
+DH005925,2024-10-26,C0313,TP. Hồ Chí Minh,Máy hút bụi cầm tay,Gia dụng,4,1.590.000đ,0.0,Website,Hoàn thành
+DH001376,12-06-2023,C1138,Hà Nội,Balo laptop,Sách & Văn phòng phẩm,1,390000,0.0,App,Hoàn thành
+DH006635,29/12/2024,C0933,Cần Thơ,Chuột không dây,Điện tử,4,250000,0.0,App,Hoàn thành
+DH001243,2023-05-24,C0139,Cần Thơ,Đầm công sở,Thời trang,1,559.000đ,0.2,App,Hoàn thành
+DH003360,2024-01-31,C0802,TP. Hồ Chí Minh,Quần jean nam,Thời trang,3,499.000đ,0.2,Cửa hàng,Hoàn thành
+DH006613,28-12-2024,C0373,Đồng Nai,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,"35,000 VND",15%,Sàn TMĐT,Hoàn thành
+DH006594,2024-12-26,C1091,TP. Hồ Chí Minh,Sách lập trình Python,Sách & Văn phòng phẩm,2,"239,000 VND",0.0,Cửa hàng,Hoàn thành
+DH003931,2024-03-22,C0964,Quảng Ninh,Bàn phím cơ,Điện tử,5,1290000,0%,Website,Hoàn thành
+DH000855,2023-04-05,C0548,Hà Nội,Nồi cơm điện 1.8L,Gia dụng,3,1.190.000đ,0.0,App,Hoàn thành
+DH004572,2024-06-02,C0142,TP. Hồ Chí Minh,Áo kiểu nữ,Thời trang,2,299000,0.0,App,Hoàn thành
+DH000933,15-04-2023,C0841,đà nẵng,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,0.0,App,Hoàn thành
+DH000664,2023-03-11,C1159,TP. Hồ Chí Minh,Cây lau nhà xoay,Gia dụng,3,350000,20%,Cửa hàng,Hoàn thành
+DH005012,24-07-2024,C0897,Hà Nội,Áo thun nam,Thời trang,4,199000,0%,App,Hoàn thành
+DH002154,2023-09-27,C0127,Ha Noi,Cáp USB-C,Điện tử,1,90000,0%,Website,Hoàn thành
+DH003227,20/01/2024,C0423,Hải Phòng,Sổ tay A5,Sách & Văn phòng phẩm,2,45.000đ,0%,Website,Đổi trả
+DH002311,2023-10-12,C0335,Hà Nội,Ốp lưng,Điện tử,2,120000,0%,Sàn TMĐT,HOAN THANH
+DH005898,2024-10-23,C0242,Đà Nẵng,Điện thoại A1,Điện tử,1,3.990.000đ,15%,Cửa hàng,Hoàn thành
+DH003672,23-02-2024,C0199,Nha Trang,Nồi cơm điện 1.8L,Gia dụng,5,1.190.000đ,0.05,Website,Đã hủy
+DH002229,2023-10-05,C0457,tp. hồ chí minh ,Robot hút bụi,Gia dụng,1,5990000,15%,App,Hoàn thành
+DH006515,17-12-2024,C1147,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,4,69000,0%,Cửa hàng,Hoàn thành
+DH000493,19/02/2023,C0964,Quảng Ninh,Đầm công sở,Thời trang,1,559.000đ,0.0,Website,Hoàn thành
+DH004697,2024-06-18,C0267,Nha Trang,Áo thun nam,Thời trang,3,"199,000 VND",0.0,Cửa hàng,Hoàn thành
+DH004669,2024-06-15,C0305,Hải Phòng,  Áo thun nam ,Thời trang,1,199.000đ,0.2,Sàn TMĐT,Hoàn thành
+DH000591,03/03/2023,C0951,Ho Chi Minh,  Áo thun nam ,Thời trang,5,199000,0.1,Cửa hàng,Hoàn thành
+DH005582,22/09/2024,C0534,Hà Nội,Chân váy,Thời trang,1,"329,000 VND",10%,App,Hoàn thành
+DH004880,08/07/2024,C0797,,Balo laptop,Sách & Văn phòng phẩm,1,390.000đ,0.05,Sàn TMĐT,Hoàn thành
+DH002845,2023-12-12,C0898,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,2,159000,0.2,App,Hoàn thành
+DH000194,2023-01-16,C0532,TP.HCM,Chuột không dây,Điện tử,1,"250,000 VND",0.2,App,Hoàn thành
+DH004858,2024-07-05,C0635,TP. Hồ Chí Minh,Áo kiểu nữ,Thời trang,3,299.000đ,0.1,Website,Hoàn thành
+DH004629,2024-06-09,C0669,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,"69,000 VND",0.2,Sàn TMĐT,Hoàn thành
+DH004499,25-05-2024,C0655,Bình Dương,Dép quai ngang,Thời trang,5,159000,15%,Website,Hoàn thành
+DH001918,01/09/2023,C0812,Hà Nội,Áo thun nam,Thời trang,3,199000,0.1,Cửa hàng,Hoàn thành
+DH004125,2024-04-15,C1181,Cần Thơ,Truyện thiếu nhi,Sách & Văn phòng phẩm,3,69.000đ,0.05,Website,Hoàn thành
+DH004586,2024-06-04,C0171,Quảng Ninh,Bàn phím cơ,Điện tử,2,1290000,5%,Website,Hoàn thành
+DH005606,24/09/2024,C0296,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,1,159000,0.1,App,Hoàn thành
+DH002440,29-10-2023,C1005,tp. hồ chí minh ,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0%,Cửa hàng,Hoàn thành
+DH004563,2024-06-01,C0050,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,4,45000,0%,Website,Hoàn thành
+DH002177,2023-09-29,C0717,Nha Trang,Chuột không dây,Điện tử,5,250000,0%,Sàn TMĐT,Hoàn thành
+DH005818,15-10-2024,C0616,Đồng Nai,Sách lập trình Python,Sách & Văn phòng phẩm,2,239000,0.05,,Hoàn thành
+DH004991,2024-07-21,C0421,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,1,90000,0.1,Cửa hàng,Hoàn thành
+DH000349,2023-02-02,C0882,Cần Thơ,Balo laptop,Sách & Văn phòng phẩm,2,390.000đ,0.05,,Hoàn thành
+DH006019,03-11-2024,C0929,Hà Nội,Áo kiểu nữ,,2,"299,000 VND",0%,App,Hoàn thành
+DH004270,2024-05-01,C0913,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,5,"45,000 VND",0.05,Sàn TMĐT,Hoàn thành
+DH004305,05/05/2024,C0987,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,5,45000,0.05,Sàn TMĐT,Hoàn thành
+DH001393,15-06-2023,C0189,Hà Nội,Dép quai ngang,Thời trang,3,159000,15%,App,Hoàn thành
+DH005318,2024-08-23,C0852,Bình Dương,  Dép quai ngang ,Thời trang,5,159000,0.1,App,Hoàn thành
+DH003967,2024-03-26,C0335,Hà Nội,  Truyện thiếu nhi ,Sách & Văn phòng phẩm,1,69000,0.15,Website,Hoàn thành
+DH001638,21/07/2023,C0905,Bình Dương,Cáp USB-C,Điện tử,3,90.000đ,20%,App,Hoàn thành
+DH005263,18/08/2024,C0179,Bình Dương,Nồi cơm điện 1.8L,Gia dụng,5,1190000,0.0,App,Đã hủy
+DH000891,2023-04-10,C0044,Nha Trang,Balo laptop,Sách & Văn phòng phẩm,4,390.000đ,0.15,App,Hoàn thành
+DH001794,16/08/2023,C0227,tp. hồ chí minh ,Dép quai ngang,Thời trang,4,159000,0.0,Sàn TMĐT,Đã hủy
+DH001206,2023-05-18,C1107,Sài Gòn,Nồi chiên không dầu,Gia dụng,2,1.890.000đ,0.2,App,Hoàn thành
+DH000293,2023-01-26,C0094,Hà Nội,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,0.2,Website,Hoàn thành
+DH001217,2023-05-19,C0482,Hà Nội ,Dép quai ngang,Thời trang,5,159000,0.0,Cửa hàng,Hoàn thành
+DH000353,2023-02-03,C1143,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,1,129.000đ,0.1,Sàn TMĐT,Hoàn thành
+DH001782,2023-08-14,C0647,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,5,45000,0.0,Cửa hàng,Đã hủy
+DH006565,23/12/2024,C1102,Đồng Nai,Cây lau nhà xoay,Gia dụng,3,350000,0.0,App,Hoàn thành
+DH001028,2023-04-26,C0573,Sài Gòn,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.2,App,Hoàn thành
+DH003194,2024-01-18,C1099,TP. Hồ Chí Minh,Chuột không dây,Điện tử,,250000,0.0,App,Hoàn thành
+DH006611,27/12/2024,C0302,HN,Robot hút bụi,Gia dụng,1,"5,990,000 VND",0.05,Cửa hàng,Hoàn thành
+DH005480,10-09-2024,C1195,TP. Hồ Chí Minh,Chân váy,Thời trang,1,329000,10%,,Hoàn thành
+DH000388,07/02/2023,C1009,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,2,90000,0.0,Sàn TMĐT,Hoàn thành
+DH001519,2023-07-05,C0175,TP.HCM,Quần jean nam,Thời trang,4,499000,0%,Website,Hoàn thành
+DH003235,21/01/2024,C1077,Hải Phòng,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,"35,000 VND",0.2,Website,Hoàn thành
+DH004438,2024-05-19,C1197,Ha Noi,Nồi chiên không dầu,Gia dụng,2,1890000,0.05,Cửa hàng,Hoàn thành
+DH004098,12-04-2024,C1167,Sài Gòn,Chân váy,Thời trang,1,329.000đ,0.0,App,Hoàn thành
+DH002393,2023-10-24,C0029,TP. Hồ Chí Minh,Sạc nhanh 33W,Điện tử,4,290000,0.05,App,Hoàn thành
+DH000643,09/03/2023,C1034,Cần Thơ,Balo laptop,Sách & Văn phòng phẩm,2,390000,15%,Sàn TMĐT,Hoàn thành
+DH003735,28-02-2024,C0534,Hà Nội,Cây lau nhà xoay,Gia dụng,2,350000,15%,Cửa hàng,Hoàn thành
+DH006477,14-12-2024,C0384,HCM,Bộ dao 5 món,Gia dụng,2,450.000đ,0.05,App,Hoàn thành
+DH000667,11/03/2023,C1075,Hà Nội,  Máy xay sinh tố ,Gia dụng,1,"790,000 VND",0.0,App,Hoàn thành
+DH005154,2024-08-09,C0299,HCM,Áo kiểu nữ,Thời trang,2,299000,0.0,Website,Hoàn thành
+DH001165,13/05/2023,C0306,HN,Bàn phím cơ,Điện tử,1,1290000,0.0,Website,Hoàn thành
+DH000139,2023-01-13,C0342,Hải Phòng,Dép quai ngang,Thời trang,5,159000,0.0,Website,Hoàn thành
+DH001411,2023-06-17,C0288,TP.HCM,Pin dự phòng 10000mAh,Điện tử,5,450.000đ,0.05,Cửa hàng,Hoàn thành
+DH004061,2024-04-08,C0594,Cần Thơ,Pin dự phòng 10000mAh,Điện tử,2,450.000đ,0%,App,Đã hủy
+DH006512,17/12/2024,C0873,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.05,App,Hoàn thành
+DH002218,2023-10-04,C0324,Hà Nội,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,0.1,Website,Hoàn thành
+DH001114,2023-05-07,C0314,tp. hồ chí minh ,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.05,Website,Đã hủy
+DH004611,2024-06-08,C0008,Hà Nội,Cáp USB-C,Điện tử,4,90.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH004759,2024-06-24,C0974,HN,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,35000,0.0,App,Hoàn thành
+DH003810,2024-03-07,C0069,Da Nang,Giày thể thao,Thời trang,1,890.000đ,0.05,App,Hoàn thành
+DH004479,23-05-2024,C1059,TP.HCM,Sổ tay A5,Sách & Văn phòng phẩm,1,"45,000 VND",0%,App,Hoàn thành
+DH003076,06/01/2024,C0514,Ho Chi Minh,Sách lập trình Python,Sách & Văn phòng phẩm,3,"239,000 VND",0.15,App,Hoàn thành
+DH002369,2023-10-21,C0935,Quảng Ninh,Balo laptop,Sách & Văn phòng phẩm,5,390000,0.1,Website,Hoàn thành
+DH004897,10-07-2024,C0809,Đà Nẵng,Nồi cơm điện 1.8L,Gia dụng,2,1.190.000đ,5%,Website,Hoàn thành
+DH000837,2023-04-03,C0683,Hà Nội,Chuột không dây,Điện tử,2,250.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH001184,2023-05-15,C1059,TP. Hồ Chí Minh,Đầm công sở,Thời trang,2,"559,000 VND",0.2,Website,Hoàn thành
+DH000749,2023-03-23,C0793,tp. hồ chí minh ,Truyện thiếu nhi,Sách & Văn phòng phẩm,,69000,0.0,Cửa hàng,Hoàn thành
+DH002342,17/10/2023,C0302, hà nội,Đầm công sở,Thời trang,3,"559,000 VND",0.0,App,Hoàn thành
+DH000118,2023-01-12,C0264,Đồng Nai,Balo laptop,Sách & Văn phòng phẩm,2,390000,0%,App,Hoàn thành
+DH000434,2023-02-12,C1172,Hải Phòng,Áo kiểu nữ,Thời trang,1,"299,000 VND",0%,Website,Hoàn thành
+DH001434,22-06-2023,C0728,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,,45.000đ,20%,App,Hoàn thành
+DH001655,2023-07-24,C1068,Ha Noi,Giày thể thao,Thời trang,5,890000,0.0,App,Hoàn thành
+DH001776,2023-08-13,C0181,Nha Trang,  Áo sơ mi nam ,Thời trang,2,359000,0.15,,Hoàn thành
+DH000768,25-03-2023,C0305,Hải Phòng,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69.000đ,0.1,App,Hoàn thành
+DH005040,27/07/2024,C0735,Sài Gòn,Máy xay sinh tố,Gia dụng,2,790000,0.15,Website,Hoàn thành
+DH001948,2023-09-05,C1142,Hà Nội,Máy xay sinh tố,Gia dụng,2,790.000đ,0.15,App,Hoàn thành
+DH001975,09/09/2023,C0069,Đà Nẵng,Pin dự phòng 10000mAh,Điện tử,4,450000,0.3,App,Hoàn thành
+DH004650,2024-06-13,C0293, hà nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35.000đ,0.1,App,Hoàn thành
+DH001886,2023-08-28,C0574,TP.HCM,Sạc nhanh 33W,Điện tử,5,290000,0%,Website,Hoàn thành
+DH006528,2024-12-19,C0804,Bình Dương,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35.000đ,0.0,Cửa hàng,Đổi trả
+DH002858,2023-12-12,C0670,Đà Nẵng,Áo thun nam,Thời trang,2,"199,000 VND",0.1,App,Hoàn thành
+DH001327,2023-06-06,C0912,,Sách kỹ năng,Sách & Văn phòng phẩm,2,129000,0.1,Website,Hoàn thành
+DH003608,2024-02-17,C0545,TP. Hồ Chí Minh,  Áo sơ mi nam ,Thời trang,1,359.000đ,0.0,,Hoàn thành
+DH003710,2024-02-26,C0718,Bình Dương,Sạc nhanh 33W,Điện tử,2,290.000đ,10%,App,Hoàn thành
+DH006020,2024-11-03,C0454,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,4,159.000đ,0.0,,Hoàn thành
+DH004006,2024-04-01,C0022,Hải Phòng,Pin dự phòng 10000mAh,Điện tử,,450.000đ,20%,,Hoàn thành
+DH005355,28-08-2024,C0970,HCM,Tai nghe không dây,Điện tử,1,890000,0.2,App,Hoàn thành
+DH006244,2024-11-23,C0082,tp. hồ chí minh ,  Truyện thiếu nhi ,Sách & Văn phòng phẩm,2,69.000đ,0.15,Website,Hoàn thành
+DH004052,07/04/2024,C1159,HCM,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69000,0%,Cửa hàng,Hoàn thành
+DH001989,2023-09-09,C0342,Hải Phòng,Pin dự phòng 10000mAh,Điện tử,4,450.000đ,0.1,Cửa hàng,Đã hủy
+DH004524,2024-05-28,C0133,HN,  Máy hút bụi cầm tay ,Gia dụng,4,1590000,0.0,Cửa hàng,Hoàn thành
+DH003508,08/02/2024,C0299,tp. hồ chí minh ,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.15,Sàn TMĐT,Hoàn thành
+DH002938,23/12/2023,C0194,Hà Nội,  Áo kiểu nữ ,Thời trang,5,299.000đ,0.0,Cửa hàng,Hoàn thành
+DH002810,2023-12-09,C0874,Quảng Ninh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0.15,Website,Hoàn thành
+DH001511,04-07-2023,C0037,Hải Phòng,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH004479,23-05-2024,C1059,TP.HCM,Sổ tay A5,Sách & Văn phòng phẩm,1,"45,000 VND",0%,App,Hoàn thành
+DH004355,11/05/2024,C0914,Cần Thơ,Chuột không dây,Điện tử,1,250000,0.2,Website,Hoàn thành
+DH003198,18/01/2024,C1150,Bình Dương,Chân váy,Thời trang,2,329.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH002470,02/11/2023,C0100,Đà Nẵng,Balo laptop,Sách & Văn phòng phẩm,4,390.000đ,0%,Website,Hoàn thành
+DH001200,2023-05-17,C0067,Bình Dương,Pin dự phòng 10000mAh,Điện tử,5,450000,0.0,App,Hoàn thành
+DH004312,05/05/2024,C0743,Ha Noi,Sách lập trình Python,Sách & Văn phòng phẩm,-2,239.000đ,20%,App,Đã hủy
+DH003267,24/01/2024,C1042,Bình Dương,Bộ dao 5 món,Gia dụng,1,"450,000 VND",0.15,Sàn TMĐT,Hoàn thành
+DH004025,2024-04-03,C0124,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,10%,App,Đã hủy
+DH002823,10/12/2023,C0414,Sài Gòn,Ốp lưng,Điện tử,1,120000,0.15,App,Đã hủy
+DH000073,10/01/2023,C0725,Quảng Ninh,Ốp lưng,Điện tử,2,120000,0%,Website,Hoàn thành
+DH003417,03-02-2024,C0251,Hà Nội,Sách kỹ năng,Sách & Văn phòng phẩm,2,"129,000 VND",0%,Website,Hoàn thành
+DH004204,23-04-2024,C1031,HN,Máy hút bụi cầm tay,Gia dụng,4,1590000,0.1,Sàn TMĐT,Hoàn thành
+DH000755,2023-03-25,C0572,TP. Hồ Chí Minh,Ốp lưng,Điện tử,1,"120,000 VND",0.2,Sàn TMĐT,Hoàn thành
+DH001505,2023-07-03,C0322,Bình Dương,Điện thoại A5,Điện tử,1,6490000,0.1,Website,Hoàn thành
+DH003889,2024-03-17,C0394,Nha Trang,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,5%,Website,Hoàn thành
+DH006435,2024-12-12,C0585,TP. Hồ Chí Minh,"Laptop văn phòng 14""",Điện tử,1,12490000,0.2,Website,Hoàn thành
+DH001367,2023-06-11,C1047,Hà Nội,Sách kỹ năng,Sách & Văn phòng phẩm,5,129.000đ,0.2,Website,Hoàn thành
+DH000449,14/02/2023,C1151,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,4,"45,000 VND",0.2,Sàn TMĐT,Hoàn thành
+DH002674,2023-11-23,C1165,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69000,0.1,Sàn TMĐT,Hoàn thành
+DH005878,21/10/2024,C0962,Hà Nội ,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,15%,App,Đã hủy
+DH006563,23/12/2024,C0397,Nha Trang,Cáp USB-C,Điện tử,1,90000,0%,App,Hoàn thành
+DH006210,19/11/2024,C0679,TP. Hồ Chí Minh,Điện thoại A5,Điện tử,1,6490000,0.0,Cửa hàng,Hoàn thành
+DH003854,2024-03-14,C1123,tp. hồ chí minh ,Truyện thiếu nhi,Sách & Văn phòng phẩm,3,69.000đ,0.0,App,Hoàn thành
+DH000049,2023-01-07,C0446,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,5,35.000đ,0.2,Website,Hoàn thành
+DH004497,24/05/2024,C1195,TP.HCM,Nồi cơm điện 1.8L,Gia dụng,2,1190000,10%,App,Đã hủy
+DH004399,16/05/2024,C1007,TP. Hồ Chí Minh,Điện thoại A5,Điện tử,1,"6,490,000 VND",0%,Cửa hàng,Hoàn thành
+DH003967,2024-03-26,C0335,Hà Nội,  Truyện thiếu nhi ,Sách & Văn phòng phẩm,1,69000,0.15,Website,Hoàn thành
+DH000002,2023-01-01,C0573,HCM,Ốp lưng,Điện tử,2,120.000đ,20%,Cửa hàng,Hoàn thành
+DH002880,15/12/2023,C0092,Sài Gòn,Áo kiểu nữ,Thời trang,1,299000,0%,App,Hoàn thành
+DH001600,2023-07-16,C0198,TP. Hồ Chí Minh,Cây lau nhà xoay,Gia dụng,2,350000,15%,Sàn TMĐT,Hoàn thành
+DH000595,03/03/2023,C0303,tp. hồ chí minh ,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,0.05,Cửa hàng,Hoàn thành
+DH000629,2023-03-07,C0250,Đà Nẵng,Ốp lưng,Điện tử,1,120000,0.0,Sàn TMĐT,Hoàn thành
+DH000501,20/02/2023,C0359,Ha Noi,Chân váy,Thời trang,4,329000,0%,Website,Hoàn thành
+DH001078,02/05/2023,C0041,Đồng Nai,Ốp lưng,Điện tử,1,120000,0%,Sàn TMĐT,Đã hủy
+DH005488,2024-09-11,C0647,Ho Chi Minh,Cáp USB-C,Điện tử,1,90.000đ,15%,Website,Hoàn thành
+DH002499,05/11/2023,C1046,,Sổ tay A5,Sách & Văn phòng phẩm,1,"45,000 VND",0%,Sàn TMĐT,Hoàn thành
+DH006239,23-11-2024,C0514,HCM,Chuột không dây,Điện tử,1,250000,0.2,Cửa hàng,Hoàn thành
+DH003793,2024-03-05,C0276,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.05,Website,Đổi trả
+DH005290,21-08-2024,C1117,Hải Phòng,Điện thoại A5,Điện tử,1,"6,490,000 VND",0.0,App,Hoàn thành
+DH006257,2024-11-25,C0883,đà nẵng,Dép quai ngang,Thời trang,1,159000,0.15,Cửa hàng,Hoàn thành
+DH004380,13/05/2024,C0236,Cần Thơ,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69.000đ,0.1,Sàn TMĐT,Hoàn thành
+DH004005,01/04/2024,C1169,Hà Nội,Máy hút bụi cầm tay,Gia dụng,3,1590000,0.05,Website,Hoàn thành
+DH003974,27/03/2024,C0881,Cần Thơ,Bộ dao 5 món,Gia dụng,3,"450,000 VND",0%,Website,Hoàn thành
+DH004577,2024-06-03,C0017,TP. Hồ Chí Minh,Sách lập trình Python,Sách & Văn phòng phẩm,5,239.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH001864,25-08-2023,C0984,TP.HCM,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35000,0.1,Sàn TMĐT,Hoàn thành
+DH000057,2023-01-08,C0053,Hà Nội,Ốp lưng,Điện tử,1,120.000đ,20%,App,Hoàn thành
+DH005726,06/10/2024,C0608,Hà Nội,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,0.0,App,Đổi trả
+DH006522,2024-12-19,C0167,Đà Nẵng,Sạc nhanh 33W,Điện tử,1,290.000đ,20%,Cửa hàng,Hoàn thành
+DH005251,17-08-2024,C0902,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69.000đ,0.0,Website,Hoàn thành
+DH000688,14-03-2023,C0157,Cần Thơ,Đầm công sở,Thời trang,1,559.000đ,0%,Website,Hoàn thành
+DH005609,2024-09-25,C0565,TP.HCM,Ốp lưng,Điện tử,1,"120,000 VND",0%,App,Hoàn thành
+DH005825,2024-10-16,C0309,Hải Phòng,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,20%,Website,Hoàn thành
+DH002163,2023-09-27,C1090,Đồng Nai,Sách kỹ năng,,1,129.000đ,0.15,App,Hoàn thành
+DH004084,2024-04-10,C0992,tp. hồ chí minh ,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35.000đ,0%,Website,Đã hủy
+DH001148,2023-05-11,C0263,Hà Nội,Máy xay sinh tố,Gia dụng,3,"790,000 VND",0%,Sàn TMĐT,Hoàn thành
+DH005439,06/09/2024,C0407,HCM,Máy xay sinh tố,Gia dụng,1,790.000đ,0.15,App,Hoàn thành
+DH004431,2024-05-19,C0119,đà nẵng,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.0,App,Hoàn thành
+DH005752,09/10/2024,C0995,Đà Nẵng,Áo kiểu nữ,Thời trang,5,299.000đ,0.0,Cửa hàng,Hoàn thành
+DH001835,2023-08-21,C0198,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,2,159.000đ,0.15,Sàn TMĐT,Hoàn thành
+DH002984,2023-12-27,C0533,TP. Hồ Chí Minh,Chuột không dây,Điện tử,5,250.000đ,0.2,Cửa hàng,Hoàn thành
+DH006462,2024-12-12,C0737,Đà Nẵng,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0.2,Sàn TMĐT,Hoàn thành
+DH000796,28/03/2023,C0778,Sài Gòn,Tai nghe không dây,Điện tử,1,890000,5%,App,Hoàn thành
+DH004102,12/04/2024,C0033,Bình Dương,Cây lau nhà xoay,Gia dụng,3,350.000đ,0.0,App,Hoàn thành
+DH001266,28/05/2023,C0943,Đà Nẵng,Điện thoại A5,Điện tử,1,6.490.000đ,0.0,Website,Hoàn thành
+DH005222,2024-08-15,C0677,Đà Nẵng,Bút bi (hộp 10),Sách & Văn phòng phẩm,5,35000,0.0,Cửa hàng,Hoàn thành
+DH005513,14/09/2024,C0272,Huế,Nồi chiên không dầu,Gia dụng,2,1890000,0.2,Website,Hoàn thành
+DH006251,2024-11-24,C0603,Nha Trang,Pin dự phòng 10000mAh,Điện tử,1,450000,20%,Cửa hàng,Hoàn thành
+DH003302,28/01/2024,C0206,Nha Trang,Đầm công sở,Thời trang,2,559000,0.0,Cửa hàng,Hoàn thành
+DH003300,2024-01-28,C0055,đà nẵng,Cáp USB-C,Điện tử,1,90000,10%,App,Hoàn thành
+DH003447,2024-02-05,C1164,Huế,Cáp USB-C,Điện tử,5,90.000đ,0.0,Cửa hàng,Hoàn thành
+DH005355,28-08-2024,C0970,HCM,Tai nghe không dây,Điện tử,1,890000,0.2,App,Hoàn thành
+DH001860,25/08/2023,C0808,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,,35.000đ,0%,Cửa hàng,Hoàn thành
+DH001324,2023-06-05,C0171,Quảng Ninh,Áo kiểu nữ,Thời trang,1,299000,0.1,Sàn TMĐT,Hoàn thành
+DH006085,2024-11-10,C0562,Bình Dương,Áo thun nam,Thời trang,3,199.000đ,0.0,Cửa hàng,Hoàn thành
+DH005747,09/10/2024,C0660,Đà Nẵng,Cáp USB-C,Điện tử,4,90000,10%,Cửa hàng,Đổi trả
+DH006292,28-11-2024,C0811,Ha Noi,Áo sơ mi nam,Thời trang,1,359000,0.2,Website,Đã hủy
+DH001945,2023-09-04,C0136,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,2,129.000đ,0.0,App,Hoàn thành
+DH004117,2024-04-14,C1107,HCM,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,0.0,Sàn TMĐT,Hoàn thành
+DH002284,10-10-2023,C0782,Nha Trang,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,30%,Cửa hàng,Đổi trả
+DH005260,18/08/2024,C1116,Huế,Sổ tay A5,Sách & Văn phòng phẩm,4,"45,000 VND",0.15,Website,Hoàn thành
+DH003832,10-03-2024,C0138,TP. Hồ Chí Minh,Ốp lưng,Điện tử,2,120.000đ,0%,Sàn TMĐT,Hoàn thành
+DH001312,2023-06-04,C1034,Cần Thơ,Áo kiểu nữ,Thời trang,5,299.000đ,0.0,Website,Hoàn thành
+DH002727,30-11-2023,C0336,Đồng Nai,Nồi cơm điện 1.8L,Gia dụng,2,1190000,0.2,Website,Hoàn thành
+DH005376,31-08-2024,C0974,Ha Noi,Đầm công sở,Thời trang,2,559.000đ,0%,App,Hoàn thành
+DH002368,2023-10-21,C0882,Cần Thơ,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,"69,000 VND",0.15,App,Hoàn thành
+DH000679,2023-03-13,C0191,Ho Chi Minh,Cáp USB-C,Điện tử,2,90000,0.2,App,Hoàn thành
+DH006309,30-11-2024,C0558,Cần Thơ,Nồi cơm điện 1.8L,Gia dụng,5,1.190.000đ,0.0,Sàn TMĐT,Đã hủy
+DH003597,16/02/2024,C1198,,Balo laptop,Sách & Văn phòng phẩm,2,390000,0.2,Website,Hoàn thành
+DH005464,2024-09-09,C0712,TP. Hồ Chí Minh,  Tai nghe không dây ,Điện tử,5,890000,0.1,Cửa hàng,Hoàn thành
+DH005389,2024-09-01,C0756,,Cáp USB-C,Điện tử,1,90000,0%,App,Hoàn thành
+DH002872,2023-12-14,C0829,TP. Hồ Chí Minh,Pin dự phòng 10000mAh,Điện tử,4,450.000đ,15%,App,Hoàn thành
+DH002811,2023-12-09,C0800,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,1,90000,0.1,Cửa hàng,Hoàn thành
+DH000483,2023-02-18,C1120,Hải Phòng,Dép quai ngang,Thời trang,4,159.000đ,0.2,Website,Hoàn thành
+DH001538,2023-07-07,C0682,,Đầm công sở,Thời trang,2,"559,000 VND",15%,App,Hoàn thành
+DH000352,2023-02-02,C0795,TP. Hồ Chí Minh,  Tai nghe không dây ,Điện tử,2,"890,000 VND",0.15,Sàn TMĐT,Hoàn thành
+DH000187,2023-01-16,C0742,Cần Thơ,Cáp USB-C,Điện tử,5,90.000đ,0.1,Cửa hàng,Hoàn thành
+DH002899,17/12/2023,C0643,Huế,Đầm công sở,Thời trang,,559000,0%,Cửa hàng,Đổi trả
+DH003307,28/01/2024,C0493,Bình Dương,Balo laptop,Sách & Văn phòng phẩm,3,390000,0%,App,Hoàn thành
+DH005549,2024-09-18,C0098,Bình Dương,Áo sơ mi nam,Thời trang,2,359000,5%,App,Hoàn thành
+DH001584,15/07/2023,C0281,Nha Trang,Nồi chiên không dầu,Gia dụng,1,1890000,0.1,App,Hoàn thành
+DH003667,2024-02-23,C0260,TP. Hồ Chí Minh,Đầm công sở,Thời trang,2,559.000đ,0.15,Website,Đổi trả
+DH000856,2023-04-05,C0098,Bình Dương,Sách kỹ năng,,2,129.000đ,20%,App,Hoàn thành
+DH002717,2023-11-28,C0932,Hà Nội,Sách kỹ năng,Sách & Văn phòng phẩm,5,129000,5%,Cửa hàng,Hoàn thành
+DH002183,30-09-2023,C0299,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,3,129.000đ,0.1,Website,Hoàn thành
+DH005420,2024-09-05,C0981,đà nẵng,Pin dự phòng 10000mAh,Điện tử,1,450000,0.2,App,Hoàn thành
+DH001588,15/07/2023,C0640,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,1,129000,0%,Cửa hàng,Hoàn thành
+DH003645,21/02/2024,C0336,Đồng Nai,Áo sơ mi nam,Thời trang,3,"359,000 VND",0.0,Cửa hàng,Hoàn thành
+DH002914,2023-12-19,C0885,Đồng Nai,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,"35,000 VND",20%,App,Hoàn thành
+DH005289,2024-08-21,C0463,tp. hồ chí minh ,Chuột không dây,Điện tử,3,"250,000 VND",0.15,App,Hoàn thành
+DH000178,2023-01-15,C1011,TP. Hồ Chí Minh,Áo thun nam,Thời trang,3,199000,0.0,App,Hoàn thành
+DH003983,2024-03-28,C0253,Hà Nội,Balo laptop,Sách & Văn phòng phẩm,1,"390,000 VND",0.2,Website,Hoàn thành
+DH004806,2024-06-30,C0893,Nha Trang,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,"35,000 VND",15%,Cửa hàng,Hoàn thành
+DH003404,2024-02-03,C0129,Hà Nội,Đầm công sở,Thời trang,1,559000,10%,App,Hoàn thành
+DH006590,2024-12-25,C0557,HN,Pin dự phòng 10000mAh,Điện tử,1,"450,000 VND",0.2,,Đã hủy
+DH004265,2024-04-30,C0649,Ha Noi,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,"69,000 VND",0.15,App,Hoàn thành
+DH003112,10/01/2024,C0252,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.2,Sàn TMĐT,Hoàn thành
+DH004664,2024-06-15,C0594,Cần Thơ,Áo kiểu nữ,Thời trang,5,"299,000 VND",0.0,Sàn TMĐT,Đổi trả
+DH005422,05-09-2024,C0302,Hà Nội,Ốp lưng,Điện tử,5,120000,0.05,Cửa hàng,Hoàn thành
+DH001767,10/08/2023,C0411,HN,  Sổ tay A5 ,Sách & Văn phòng phẩm,2,45000,0.0,Website,Hoàn thành
+DH001169,14/05/2023,C0635,Ho Chi Minh,  Áo thun nam ,Thời trang,3,199000,5%,App,Hoàn thành
+DH006638,2024-12-30,C1002,Hà Nội,Áo thun nam,Thời trang,2,199.000đ,0.0,Website,Hoàn thành
+DH005002,2024-07-23,C0864,Bình Dương,Sách lập trình Python,Sách & Văn phòng phẩm,1,239.000đ,0.1,Cửa hàng,Hoàn thành
+DH005145,08/08/2024,C0502,Bình Dương,Ốp lưng,Điện tử,1,120000,0.1,App,Hoàn thành
+DH004969,2024-07-19,C0830,Hà Nội,  Sạc nhanh 33W ,Điện tử,3,290.000đ,0%,App,Hoàn thành
+DH000819,01/04/2023,C1067,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,1,45000,0%,App,Hoàn thành
+DH004124,14/04/2024,C0282,TP. Hồ Chí Minh,Đầm công sở,Thời trang,2,559.000đ,0.0,Cửa hàng,Hoàn thành
+DH002563,2023-11-11,C0418,,Pin dự phòng 10000mAh,Điện tử,5,450000,0.2,Cửa hàng,Đổi trả
+DH001559,2023-07-11,C0588,Quảng Ninh,Áo sơ mi nam,Thời trang,3,359000,0%,App,Hoàn thành
+DH002115,23/09/2023,C0275,Cần Thơ,Cây lau nhà xoay,Gia dụng,1,350000,20%,App,Hoàn thành
+DH000928,15/04/2023,C0481,Đà Nẵng,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69000,0.0,,Hoàn thành
+DH004865,2024-07-06,C0984,TP.HCM,Chuột không dây,Điện tử,1,250000,0.1,Sàn TMĐT,Hoàn thành
+DH002604,2023-11-14,C0299,Sài Gòn,Sạc nhanh 33W,Điện tử,3,290000,0.05,Website,Hoàn thành
+DH001690,2023-07-29,C0717,Nha Trang,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.15,Website,Hoàn thành
+DH004576,2024-06-03,C1024,Hải Phòng,Pin dự phòng 10000mAh,Điện tử,1,"450,000 VND",20%,App,Hoàn thành
+DH006028,04/11/2024,C1052,Hà Nội,  Chuột không dây ,Điện tử,1,250.000đ,0.1,Sàn TMĐT,Đã hủy
+DH002933,2023-12-22,C0317,Ho Chi Minh,Quần jean nam,Thời trang,2,499000,0.0,App,Hoàn thành
+DH003321,2024-01-29,C0138,TP. Hồ Chí Minh,Đầm công sở,Thời trang,3,559.000đ,0.2,Cửa hàng,Hoàn thành
+DH003577,15-02-2024,C0443,Cần Thơ,Nồi chiên không dầu,Gia dụng,5,"1,890,000 VND",0.1,Sàn TMĐT,Hoàn thành
+DH005503,2024-09-13,C0473,Quảng Ninh,Sách kỹ năng,Sách & Văn phòng phẩm,3,129000,0.2,Website,Hoàn thành
+DH000777,2023-03-26,C0816,Đồng Nai,Quần jean nam,Thời trang,2,499000,0.15,Website,Đã hủy
+DH006382,07/12/2024,C0581,Hà Nội ,Balo laptop,Sách & Văn phòng phẩm,2,390.000đ,20%,App,Hoàn thành
+DH000140,2023-01-13,C0759,TP. Hồ Chí Minh,Pin dự phòng 10000mAh,Điện tử,1,450.000đ,15%,Cửa hàng,Hoàn thành
+DH002810,2023-12-09,C0874,Quảng Ninh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0.15,Website,Hoàn thành
+DH005151,2024-08-08,C0109,TP. Hồ Chí Minh,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,15%,Cửa hàng,Đã hủy
+DH006603,26-12-2024,C0759,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.05,Website,Đổi trả
+DH000262,2023-01-21,C0726,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0%,Sàn TMĐT,Hoàn thành
+DH001577,2023-07-14,C0057,TP.HCM,Điện thoại A5,Điện tử,1,6.490.000đ,0.15,Cửa hàng,Hoàn thành
+DH005950,2024-10-28,C0916, hà nội,Sổ tay A5,Sách & Văn phòng phẩm,4,45000,0.0,App,Hoàn thành
+DH000420,2023-02-11,C0683,Hà Nội,Cáp USB-C,Điện tử,1,"90,000 VND",0.0,Cửa hàng,Hoàn thành
+DH001479,2023-07-01,C0531,Da Nang,Sạc nhanh 33W,Điện tử,5,290000,0.05,Cửa hàng,Hoàn thành
+DH002552,10/11/2023,C0993,TP. Hồ Chí Minh,  Sách kỹ năng ,Sách & Văn phòng phẩm,2,129000,0.0,App,Hoàn thành
+DH003698,25/02/2024,C0680,Sài Gòn,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,0%,App,Đã hủy
+DH001754,08/08/2023,C0223,Quảng Ninh,Áo thun nam,Thời trang,4,199000,0%,Cửa hàng,Hoàn thành
+DH005427,2024-09-06,C0468,Cần Thơ,Sách kỹ năng,Sách & Văn phòng phẩm,2,129.000đ,0%,Website,Hoàn thành
+DH001377,12/06/2023,C1073,Đà Nẵng,Truyện thiếu nhi,Sách & Văn phòng phẩm,3,"69,000 VND",0.1,Cửa hàng,Hoàn thành
+DH002004,2023-09-12,C0308,Hải Phòng,Pin dự phòng 10000mAh,Điện tử,4,450.000đ,5%,Cửa hàng,Đã hủy
+DH003839,2024-03-11,C0049,TP. Hồ Chí Minh,Chuột không dây,Điện tử,1,250000,0.15,App,Hoàn thành
+DH002223,2023-10-04,C0653,Nha Trang,Cáp USB-C,Điện tử,,90.000đ,0.1,Website,Hoàn thành
+DH005978,30/10/2024,C0331,TP. Hồ Chí Minh,Áo kiểu nữ,Thời trang,2,299000,20%,,Hoàn thành
+DH002977,26/12/2023,C0657,Hải Phòng,Sách kỹ năng,Sách & Văn phòng phẩm,,129000,0.05,Cửa hàng,Hoàn thành
+DH005219,2024-08-15,C0149,,Chân váy,Thời trang,5,"329,000 VND",0%,Website,Đổi trả
+DH005651,29/09/2024,C0428,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,2,90.000đ,0.0,App,Hoàn thành
+DH006158,2024-11-14,C0383,Đồng Nai,Áo sơ mi nam,Thời trang,1,359000,5%,Sàn TMĐT,Hoàn thành
+DH002021,14/09/2023,C0484, hà nội,Quần jean nam,Thời trang,2,499000,0.15,Website,Hoàn thành
+DH000606,2023-03-04,C0332,Cần Thơ,Sạc nhanh 33W,Điện tử,4,"290,000 VND",5%,Website,Hoàn thành
+DH000407,09-02-2023,C1033,TP.HCM,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69.000đ,0.05,App,Hoàn thành
+DH003216,2024-01-20,C0762,Bình Dương,Giày thể thao,Thời trang,5,"890,000 VND",0%,Cửa hàng,Hoàn thành
+DH003651,2024-02-21,C0054,HCM,Dép quai ngang,Thời trang,2,159000,0%,App,Hoàn thành
+DH005279,20/08/2024,C1195,TP. Hồ Chí Minh,Bộ dao 5 món,Gia dụng,4,450000,0.0,Website,Hoàn thành
+DH005122,2024-08-06,C0252,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.1,App,Hoàn thành
+DH005808,14/10/2024,C1046,TP.HCM,Máy xay sinh tố,Gia dụng,5,790000,15%,,Đã hủy
+DH001689,29-07-2023,C0821,Hà Nội,Áo kiểu nữ,Thời trang,5,"299,000 VND",0.15,Cửa hàng,Hoàn thành
+DH001103,2023-05-04,C0412,HCM,Dép quai ngang,Thời trang,1,159000,0.2,Sàn TMĐT,Hoàn thành
+DH004387,2024-05-14,C0629,Bình Dương,Dép quai ngang,Thời trang,2,159000,0.2,Website,Hoàn thành
+DH000831,2023-04-02,C0299,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,2,"90,000 VND",0.0,App,Hoàn thành
+DH000330,2023-01-30,C0763,Hà Nội,Đầm công sở,Thời trang,1,559000,0.15,App,Hoàn thành
+DH002643,2023-11-19,C0437,Hà Nội ,Sạc nhanh 33W,Điện tử,5,290.000đ,0.1,Website,Hoàn thành
+DH005345,2024-08-27,C0901,Đà Nẵng,Balo laptop,Sách & Văn phòng phẩm,3,390000,0.0,Cửa hàng,Hoàn thành
+DH001685,2023-07-29,C0707,Đà Nẵng,Ốp lưng,Điện tử,1,120000,0.15,Cửa hàng,Đã hủy
+DH001914,01/09/2023,C0835, hà nội,Cáp USB-C,Điện tử,3,90.000đ,0.05,App,Hoàn thành
+DH001061,30-04-2023,C0548,Hà Nội ,Quần jean nam,Thời trang,4,499000,0.1,Cửa hàng,Hoàn thành
+DH005188,2024-08-12,C0133,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.05,Sàn TMĐT,Hoàn thành
+DH005020,2024-07-25,C0319,Đà Nẵng,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,"35,000 VND",0.05,App,Hoàn thành
+DH003633,2024-02-20,C0479,Hà Nội ,Cáp USB-C,Điện tử,3,90.000đ,0.1,Cửa hàng,Đã hủy
+DH003415,03-02-2024,C0645,TP. Hồ Chí Minh,Cáp USB-C,,4,90.000đ,15%,Sàn TMĐT,Hoàn thành
+DH001033,27/04/2023,C0077,Cần Thơ,Áo thun nam,Thời trang,5,199.000đ,0.1,Sàn TMĐT,Hoàn thành
+DH003987,29-03-2024,C0332,Cần Thơ,Bàn phím cơ,Điện tử,2,1290000,15%,Cửa hàng,Hoàn thành
+DH003568,2024-02-14,C0490,TP. Hồ Chí Minh,Ốp lưng,Điện tử,5,120.000đ,0.0,Website,Hoàn thành
+DH001404,16-06-2023,C0086,Đồng Nai,Chân váy,Thời trang,1,"329,000 VND",0%,Website,Hoàn thành
+DH005991,2024-10-31,C0251,,Áo kiểu nữ,Thời trang,1,299000,0.0,Sàn TMĐT,Đã hủy
+DH002614,2023-11-16,C1021,Quảng Ninh,Nồi chiên không dầu,Gia dụng,1,1890000,0.05,Website,Hoàn thành
+DH003553,2024-02-11,C0415,Hải Phòng,Áo kiểu nữ,Thời trang,5,299.000đ,0.0,App,Hoàn thành
+DH003370,2024-02-01,C0661,Ha Noi,Cây lau nhà xoay,Gia dụng,1,350000,0.2,App,Hoàn thành
+DH002770,05/12/2023,C0631,Đà Nẵng,Chuột không dây,Điện tử,1,250.000đ,0.0,Website,Hoàn thành
+DH004163,2024-04-19,C0184,Quảng Ninh,Sổ tay A5,Sách & Văn phòng phẩm,1,"45,000 VND",0.2,Cửa hàng,Hoàn thành
+DH005104,03/08/2024,C0123,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,4,159000,0.0,Website,Hoàn thành
+DH006350,04/12/2024,C0600,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,2,45.000đ,0.1,Sàn TMĐT,Hoàn thành
+DH001747,07/08/2023,C0803,Đồng Nai,Balo laptop,Sách & Văn phòng phẩm,5,390.000đ,0.0,App,Hoàn thành
+DH000086,11/01/2023,C0250,Đà Nẵng,Sổ tay A5,Sách & Văn phòng phẩm,4,45000,0.0,Website,Hoàn thành
+DH006618,2024-12-28,C0899,Hà Nội,  Sạc nhanh 33W ,Điện tử,1,290000,0.2,App,Hoàn thành
+DH002979,2023-12-27,C0956,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH004186,2024-04-21,C1175,Đà Nẵng,Bút bi (hộp 10),,4,35.000đ,0.15,App,Hoàn thành
+DH006557,2024-12-22,C0309,Hải Phòng,Chuột không dây,Điện tử,1,250000,0%,App,Hoàn thành
+DH001732,2023-08-05,C1134,Ho Chi Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,3,69000,0.2,Website,Hoàn thành
+DH005441,07/09/2024,C1008,Bình Dương,"Laptop văn phòng 14""",Điện tử,1,12490000,0.0,Sàn TMĐT,Hoàn thành
+DH000884,09/04/2023,C0449,Hà Nội,Quần jean nam,Thời trang,1,499.000đ,0%,Cửa hàng,Hoàn thành
+DH005690,2024-10-03,C0594,Cần Thơ,Cây lau nhà xoay,Gia dụng,3,350000,0.2,Cửa hàng,Hoàn thành
+DH005017,2024-07-25,C0004,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,5,69000,0.05,App,Hoàn thành
+DH001540,08-07-2023,C0878,Cần Thơ,Sạc nhanh 33W,Điện tử,2,290000,0.15,Website,Hoàn thành
+DH003784,03/03/2024,C0643,Huế,Sạc nhanh 33W,Điện tử,2,290.000đ,10%,Website,Hoàn thành
+DH005656,2024-09-29,C0332,Cần Thơ,Nồi chiên không dầu,Gia dụng,2,1890000,0.15,Website,Hoàn thành
+DH000754,2023-03-24,C0135,Nha Trang,Chân váy,Thời trang,3,329.000đ,0.0,Website,Hoàn thành
+DH001087,2023-05-03,C0725,Quảng Ninh,Ốp lưng,Điện tử,1,120000,0.0,Website,Hoàn thành
+DH004718,2024-06-19,C0268,Hải Phòng,Áo thun nam,Thời trang,1,199000,15%,Website,Hoàn thành
+DH005076,2024-08-01,C0536,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,5,45.000đ,0.1,Website,Hoàn thành
+DH001716,2023-08-02,C1014,Cần Thơ,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0%,Sàn TMĐT,Hoàn thành
+DH000005,2023-01-01,C0573,TP.HCM,Áo sơ mi nam,Thời trang,1,359000,0.0,Sàn TMĐT,Hoàn thành
+DH003040,2024-01-03,C0390, hà nội,Dép quai ngang,Thời trang,4,159.000đ,0.0,Website,Hoàn thành
+DH002622,17/11/2023,C0851,Huế,Áo thun nam,Thời trang,,199000,0.0,App,Hoàn thành
+DH001610,2023-07-17,C0736,,Balo laptop,Sách & Văn phòng phẩm,5,390000,10%,App,Hoàn thành
+DH000156,2023-01-14,C0581,Hà Nội ,Truyện thiếu nhi,Sách & Văn phòng phẩm,5,69000,0.05,Website,Hoàn thành
+DH001564,2023-07-12,C0725,Quảng Ninh,Áo sơ mi nam,Thời trang,1,359000,0%,Website,Đổi trả
+DH001523,05-07-2023,C0941,,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35.000đ,15%,Sàn TMĐT,Hoàn thành
+DH000839,03/04/2023,C0624,Đồng Nai,Sổ tay A5,Sách & Văn phòng phẩm,,45.000đ,0.0,Website,Đã hủy
+DH005018,25/07/2024,C0932,Hà Nội,Sách kỹ năng,Sách & Văn phòng phẩm,4,129000,0.0,Website,Hoàn thành
+DH000198,2023-01-17,C0549,Cần Thơ,Áo thun nam,Thời trang,1,199000,5%,Sàn TMĐT,Hoàn thành
+DH003462,05/02/2024,C0077,Cần Thơ,Áo sơ mi nam,Thời trang,3,359000,0.05,Sàn TMĐT,Hoàn thành
+DH003438,2024-02-04,C0157,Cần Thơ,Áo thun nam,Thời trang,4,199.000đ,0.0,App,Hoàn thành
+DH006494,15/12/2024,C0426,TP. Hồ Chí Minh,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,0.05,App,Hoàn thành
+DH002200,2023-10-01,C0668,TP. Hồ Chí Minh,Quần jean nam,Thời trang,2,"499,000 VND",0%,App,Hoàn thành
+DH001464,2023-06-27,C1035,Đồng Nai,Quần jean nam,Thời trang,4,499000,0.0,Cửa hàng,Hoàn thành
+DH003811,2024-03-07,C0681,TP. Hồ Chí Minh,Bàn phím cơ,Điện tử,1,"1,290,000 VND",0%,Sàn TMĐT,Hoàn thành
+DH001455,2023-06-26,C0594,Cần Thơ,Bút bi (hộp 10),Sách & Văn phòng phẩm,5,35000,15%,Sàn TMĐT,Hoàn thành
+DH004660,2024-06-14,C0822,,Balo laptop,,4,390.000đ,20%,Website,Hoàn thành
+DH001708,2023-08-01,C0332,Cần Thơ,Áo kiểu nữ,Thời trang,1,299000,5%,Cửa hàng,Hoàn thành
+DH006240,2024-11-23,C1018,Đà Nẵng,Áo sơ mi nam,Thời trang,5,359000,0.1,App,Hoàn thành
+DH005781,11/10/2024,C1143,TP.HCM,Tai nghe không dây,Điện tử,1,890000,0.0,App,Hoàn thành
+DH001983,2023-09-09,C1118,Hà Nội,Truyện thiếu nhi,Sách & Văn phòng phẩm,,69.000đ,0.2,Sàn TMĐT,Hoàn thành
+DH004027,03/04/2024,C0675,tp. hồ chí minh ,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,35000,0.0,Sàn TMĐT,Hoàn thành
+DH000142,2023-01-14,C1064,Sài Gòn,Balo laptop,Sách & Văn phòng phẩm,2,390000,0%,Website,Hoàn thành
+DH001194,16-05-2023,C0013,Hải Phòng,Cây lau nhà xoay,Gia dụng,4,350000,0.15,Website,Đã hủy
+DH004488,24-05-2024,C0554,Da Nang,Sổ tay A5,Sách & Văn phòng phẩm,1,"45,000 VND",0.0,Cửa hàng,Hoàn thành
+DH002708,2023-11-27,C0707,Đà Nẵng,Điện thoại A5,Điện tử,1,6490000,20%,Cửa hàng,Hoàn thành
+DH001180,2023-05-14,C0181,Nha Trang,Pin dự phòng 10000mAh,Điện tử,4,450000,0.1,App,Hoàn thành
+DH003586,2024-02-15,C0545,TP. Hồ Chí Minh,Sạc nhanh 33W,Điện tử,2,290000,0.15,App,Hoàn thành
+DH002969,25/12/2023,C0548,HN,Ốp lưng,Điện tử,1,120000,15%,Cửa hàng,Hoàn thành
+DH004912,2024-07-12,C0335,Hà Nội,Sách kỹ năng,Sách & Văn phòng phẩm,1,129000,0%,Website,Hoàn thành
+DH000359,2023-02-03,C1127,Nha Trang,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,5%,App,hoàn thành
+DH002817,2023-12-09,C0747,Hải Phòng,  Truyện thiếu nhi ,Sách & Văn phòng phẩm,5,69000,5%,Cửa hàng,Hoàn thành
+DH002966,2023-12-25,C1193,TP. Hồ Chí Minh,Sổ tay A5,,4,45.000đ,0%,,Đổi trả
+DH004184,21/04/2024,C0390,HN,Dép quai ngang,Thời trang,1,159000,10%,Sàn TMĐT,Hoàn thành
+DH003240,2024-01-22,C0732,TP. Hồ Chí Minh,Cây lau nhà xoay,Gia dụng,1,350000,0.0,App,Hoàn thành
+DH005728,07/10/2024,C0332,,Balo laptop,Sách & Văn phòng phẩm,3,390.000đ,0.05,App,Hoàn thành
+DH005349,2024-08-27,C0434,Ha Noi,Quần jean nam,Thời trang,1,499000,0.0,Website,Hoàn thành
+DH004426,2024-05-18,C0343,Hà Nội,Giày thể thao,Thời trang,1,890000,0.05,Sàn TMĐT,Hoàn thành
+DH000826,2023-04-02,C0966,tp. hồ chí minh ,Cây lau nhà xoay,Gia dụng,1,350000,20%,Cửa hàng,Hoàn thành
+DH004042,06/04/2024,C0746,Bình Dương,Áo thun nam,Thời trang,4,199000,0.1,Cửa hàng,Hoàn thành
+DH001404,16-06-2023,C0086,Đồng Nai,Chân váy,Thời trang,1,"329,000 VND",0%,Website,Hoàn thành
+DH005851,18/10/2024,C0371,Hà Nội,Chuột không dây,Điện tử,1,250.000đ,0.0,Website,Đổi trả
+DH004304,2024-05-04,C1064,TP. Hồ Chí Minh,Nồi cơm điện 1.8L,Gia dụng,1,1190000,0.1,Website,Hoàn thành
+DH004138,2024-04-16,C0517,TP.HCM,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.0,Cửa hàng,Hoàn thành
+DH004658,2024-06-14,C0077,Cần Thơ,Chân váy,Thời trang,1,329000,0.05,Sàn TMĐT,Hoàn thành
+DH006471,13-12-2024,C0017,Ho Chi Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69.000đ,0.2,Website,Hoàn thành
+DH000175,15/01/2023,C0767,Đồng Nai,Áo thun nam,Thời trang,5,199.000đ,0.0,Website,Hoàn thành
+DH001321,05/06/2023,C0059,,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,15%,,Hoàn thành
+DH004930,2024-07-14,C0853,Hà Nội ,Pin dự phòng 10000mAh,Điện tử,1,450.000đ,0.2,Sàn TMĐT,Hoàn thành
+DH002190,30/09/2023,C0082,Ho Chi Minh,Sạc nhanh 33W,Điện tử,1,290.000đ,0.0,App,Hoàn thành
+DH006047,06-11-2024,C0661,Hà Nội,Giày thể thao,Thời trang,4,"890,000 VND",0.0,,Hoàn thành
+DH005923,2024-10-26,C0604,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35.000đ,0.0,Website,Hoàn thành
+DH005212,2024-08-14,C0010,Đà Nẵng,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,35.000đ,0.0,Website,Hoàn thành
+DH000462,16-02-2023,C0489,Cần Thơ,Áo sơ mi nam,Thời trang,,359000,0.05,Sàn TMĐT,Hoàn thành
+DH002069,2023-09-19,C0952,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,3,129000,0%,Sàn TMĐT,Đã hủy
+DH003116,2024-01-11,C0469,Da Nang,Sách lập trình Python,Sách & Văn phòng phẩm,5,239.000đ,0.0,App,Hoàn thành
+DH004713,2024-06-19,C0749,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,2,45.000đ,10%,Website,Hoàn thành
+DH002016,13-09-2023,C0929,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH000747,2023-03-23,C0426,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,2,"129,000 VND",0.2,App,Hoàn thành
+DH003571,2024-02-14,C0089,HN,Robot hút bụi,Gia dụng,,5.990.000đ,15%,Cửa hàng,Hoàn thành
+DH003175,16-01-2024,C1093,Hà Nội,Balo laptop,Sách & Văn phòng phẩm,1,390000,0.05,App,Hoàn thành
+DH001402,2023-06-16,C1074,Da Nang,Balo laptop,Sách & Văn phòng phẩm,1,390.000đ,0.2,Sàn TMĐT,Hoàn thành
+DH006286,2024-11-27,C1170,Quảng Ninh,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.2,Cửa hàng,Hoàn thành
+DH000833,02/04/2023,C0665,TP.HCM,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69000,0.05,App,Hoàn thành
+DH001457,2023-06-26,C0267,Nha Trang,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35000,0.15,Cửa hàng,Hoàn thành
+DH002144,26/09/2023,C0777,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35000,0.15,Website,Hoàn thành
+DH004954,17/07/2024,C0142,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,"35,000 VND",0.15,Sàn TMĐT,Hoàn thành
+DH002877,2023-12-15,C0755,Hà Nội,Sách lập trình Python,Sách & Văn phòng phẩm,2,239000,0%,Website,Hoàn thành
+DH004872,2024-07-07,C0827,Cần Thơ,Quần jean nam,Thời trang,1,499.000đ,0.0,App,Hoàn thành
+DH003550,2024-02-11,C0935,Quảng Ninh,Chân váy,Thời trang,1,329.000đ,0.1,Sàn TMĐT,Đã hủy
+DH006229,22/11/2024,C0771,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,,45000,0.2,Sàn TMĐT,Đổi trả
+DH004306,2024-05-05,C0512,Cần Thơ,Cáp USB-C,Điện tử,1,90000,0.0,App,Đổi trả
+DH003386,2024-02-02,C0681,,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.2,Sàn TMĐT,Hoàn thành
+DH005166,10-08-2024,C0467,Cần Thơ,Áo thun nam,Thời trang,1,199000,0%,Website,Hoàn thành
+DH000822,01/04/2023,C1011,Ho Chi Minh,Sách lập trình Python,Sách & Văn phòng phẩm,4,"239,000 VND",15%,Website,Hoàn thành
+DH002259,2023-10-08,C0656,Hải Phòng,Cây lau nhà xoay,Gia dụng,5,350000,0.05,App,Hoàn thành
+DH006075,2024-11-09,C0927,Ha Noi,Sách lập trình Python,Sách & Văn phòng phẩm,5,239000,0.2,App,Hoàn thành
+DH006631,2024-12-29,C0578,Hà Nội ,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,"35,000 VND",0.2,Sàn TMĐT,Hoàn thành
+DH003864,2024-03-16,C0469,Da Nang,Áo thun nam,Thời trang,3,199.000đ,0.0,Website,Hoàn thành
+DH001086,2023-05-03,C0587,Hải Phòng,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,35.000đ,5%,Website,Hoàn thành
+DH003883,17-03-2024,C0480,TP. Hồ Chí Minh,Nồi chiên không dầu,Gia dụng,4,1890000,5%,App,Hoàn thành
+DH004296,2024-05-03,C0793,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,1,45000,0.0,Website,Hoàn thành
+DH005536,17/09/2024,C0938,Cần Thơ,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.0,App,Hoàn thành
+DH001676,28/07/2023,C0043,,Áo thun nam,Thời trang,1,199.000đ,0.2,Website,Hoàn thành
+DH005353,2024-08-28,C0175,TP. Hồ Chí Minh,Chân váy,Thời trang,1,329000,0.0,Website,Hoàn thành
+DH005378,31-08-2024,C0485,Hà Nội,Áo thun nam,Thời trang,1,199000,15%,Sàn TMĐT,Hoàn thành
+DH000535,24/02/2023,C0094,Hà Nội,Máy hút bụi cầm tay,Gia dụng,3,1590000,0.1,Cửa hàng,Hoàn thành
+DH003611,2024-02-17,C0506,Cần Thơ,Sách kỹ năng,Sách & Văn phòng phẩm,3,129.000đ,0.0,Website,Hoàn thành
+DH004640,2024-06-10,C0133,Hà Nội,Chân váy,Thời trang,1,329000,0.0,App,Hoàn thành
+DH004711,2024-06-19,C1181,,Cáp USB-C,Điện tử,1,"90,000 VND",0%,Sàn TMĐT,Hoàn thành
+DH006029,2024-11-05,C0312,Bình Dương,Sạc nhanh 33W,Điện tử,4,290000,0.1,App,Hoàn thành
+DH001854,24/08/2023,C0759,TP. Hồ Chí Minh,Máy hút bụi cầm tay,Gia dụng,4,1.590.000đ,0.2,Cửa hàng,Hoàn thành
+DH003984,28-03-2024,C0302,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.0,Website,Hoàn thành
+DH001924,2023-09-02,C0646,,Bộ dao 5 món,Gia dụng,,450000,5%,App,Hoàn thành
+DH001349,2023-06-10,C0936,Nha Trang,Ốp lưng,Điện tử,2,120000,0.05,App,Hoàn thành
+DH003032,2024-01-02,C0740,Ho Chi Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,5,35000,0.0,App,Hoàn thành
+DH000625,2023-03-06,C0245,Hà Nội,Quần jean nam,Thời trang,2,499000,5%,Cửa hàng,Hoàn thành
+DH001555,2023-07-10,C0821,Hà Nội,Quần jean nam,Thời trang,2,499000,0.0,App,Hoàn thành
+DH001582,15-07-2023,C0244,Hà Nội,Pin dự phòng 10000mAh,Điện tử,1,"450,000 VND",0.1,,Hoàn thành
+DH005885,2024-10-22,C0625,TP. Hồ Chí Minh,Chân váy,Thời trang,2,329.000đ,0.0,Cửa hàng,Hoàn thành
+DH001099,04-05-2023,C0633,TP. Hồ Chí Minh,Cây lau nhà xoay,Gia dụng,1,350.000đ,20%,App,Hoàn thành
+DH004394,14/05/2024,C0644,Hải Phòng,Tai nghe không dây,Điện tử,1,"890,000 VND",0.0,Sàn TMĐT,Hoàn thành
+DH003262,2024-01-24,C0041,Đồng Nai,Máy xay sinh tố,Gia dụng,5,"790,000 VND",0.0,,Hoàn thành
+DH005551,2024-09-19,C0397,Nha Trang,Nồi cơm điện 1.8L,,1,1190000,0.2,Cửa hàng,Hoàn thành
+DH004743,22/06/2024,C0781,Hà Nội,Cáp USB-C,Điện tử,1,90000,0.15,Sàn TMĐT,Hoàn thành
+DH003000,29/12/2023,C0811,Ha Noi,Sạc nhanh 33W,Điện tử,4,290000,0%,Cửa hàng,Đã hủy
+DH003457,2024-02-05,C0895,Quảng Ninh,Nồi cơm điện 1.8L,Gia dụng,1,1190000,0.2,App,Hoàn thành
+DH005901,2024-10-23,C1090,Đồng Nai,Nồi cơm điện 1.8L,Gia dụng,1,"1,190,000 VND",0.0,Cửa hàng,Hoàn thành
+DH002571,2023-11-11,C1008,Bình Dương,Sạc nhanh 33W,Điện tử,1,290000,0.1,Cửa hàng,Hoàn thành
+DH003851,2024-03-13,C0996,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,2,45.000đ,0.05,App,Hoàn thành
+DH005937,2024-10-27,C0905,Bình Dương,Áo kiểu nữ,Thời trang,5,299000,0%,App,Hoàn thành
+DH001946,2023-09-05,C1050,Hà Nội,Bàn phím cơ,Điện tử,2,1290000,0.0,Sàn TMĐT,Hoàn thành
+DH006205,2024-11-19,C1038,Bình Dương,  Áo thun nam ,Thời trang,2,199000,0.15,Website,Đã hủy
+DH000931,15/04/2023,C0341,TP. Hồ Chí Minh,Chuột không dây,Điện tử,5,250000,0%,App,Hoàn thành
+DH000288,26/01/2023,C0363,TP. Hồ Chí Minh,Bộ dao 5 món,Gia dụng,3,450000,0.0,Cửa hàng,Hoàn thành
+DH004437,19-05-2024,C0762,Bình Dương,Robot hút bụi,Gia dụng,1,5990000,0%,Website,Hoàn thành
+DH001406,2023-06-17,C0585,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,,129000,5%,App,Hoàn thành
+DH004142,2024-04-16,C0542,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,4,45000,0%,Website,Hoàn thành
+DH003041,2024-01-03,C0573,TP. Hồ Chí Minh,Máy hút bụi cầm tay,Gia dụng,3,1590000,0%,Cửa hàng,Hoàn thành
+DH004657,14-06-2024,C0861,TP. Hồ Chí Minh,Đầm công sở,Thời trang,3,559.000đ,0.0,App,Hoàn thành
+DH006404,2024-12-08,C0581,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.2,App,Hoàn thành
+DH002410,2023-10-26,C0579,Nha Trang,Máy hút bụi cầm tay,Gia dụng,4,1.590.000đ,20%,Website,Hoàn thành
+DH000403,2023-02-09,C1102,Đồng Nai,Truyện thiếu nhi,Sách & Văn phòng phẩm,4,69000,0.0,,Hoàn thành
+DH000967,2023-04-19,C1181,Cần Thơ,Pin dự phòng 10000mAh,Điện tử,1,450000,0.2,Cửa hàng,Hoàn thành
+DH002881,15/12/2023,C0910,TP. Hồ Chí Minh,Pin dự phòng 10000mAh,Điện tử,2,450.000đ,0.0,Website,Hoàn thành
+DH002121,24-09-2023,C1195,Ho Chi Minh,Chuột không dây,Điện tử,2,250.000đ,0.1,Website,Hoàn thành
+DH003178,16-01-2024,C0655,Bình Dương,Điện thoại A5,Điện tử,1,6.490.000đ,0.05,Cửa hàng,Hoàn thành
+DH003247,2024-01-23,C0836,Hà Nội,  Áo thun nam ,Thời trang,2,"199,000 VND",0.2,Cửa hàng,Hoàn thành
+DH001033,27/04/2023,C0077,Cần Thơ,Áo thun nam,Thời trang,5,199.000đ,0.1,Sàn TMĐT,Hoàn thành
+DH002051,17/09/2023,C0431,HN,Sách kỹ năng,Sách & Văn phòng phẩm,2,"129,000 VND",0.0,Website,Hoàn thành
+DH001463,27-06-2023,C1104,Bình Dương,Đầm công sở,Thời trang,1,559000,0.2,Cửa hàng,Hoàn thành
+DH004503,25/05/2024,C0485,HN,Sách lập trình Python,Sách & Văn phòng phẩm,5,239000,0.15,Cửa hàng,Hoàn thành
+DH003733,28/02/2024,C0141,Đà Nẵng,Áo kiểu nữ,Thời trang,4,"299,000 VND",0.2,Cửa hàng,Hoàn thành
+DH004124,14/04/2024,C0282,TP. Hồ Chí Minh,Đầm công sở,Thời trang,2,559.000đ,0.0,Cửa hàng,Hoàn thành
+DH004538,2024-05-30,C0364,Hà Nội,Ốp lưng,Điện tử,1,120.000đ,0.0,Cửa hàng,Đổi trả
+DH000386,2023-02-06,C0302,Ha Noi,Dép quai ngang,Thời trang,,"159,000 VND",0.05,Cửa hàng,Hoàn thành
+DH002728,2023-11-30,C0723,Da Nang,Áo thun nam,Thời trang,1,199.000đ,20%,Website,Đã hủy
+DH003369,2024-02-01,C0775,Ha Noi,Giày thể thao,Thời trang,1,890000,0.0,Sàn TMĐT,Hoàn thành
+DH000685,2023-03-14,C0018,TP. Hồ Chí Minh,Tai nghe không dây,Điện tử,4,890.000đ,15%,Cửa hàng,Hoàn thành
+DH001640,2023-07-21,C0999,Hà Nội,Tai nghe không dây,Điện tử,5,"890,000 VND",0.0,App,Hoàn thành
+DH005535,2024-09-17,C0218,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,3,159000,0.0,Cửa hàng,Hoàn thành
+DH005832,2024-10-16,C0779,Hà Nội,Sách kỹ năng,Sách & Văn phòng phẩm,2,129.000đ,0.15,Website,Hoàn thành
+DH004361,2024-05-11,C1186,TP. Hồ Chí Minh,  Ốp lưng ,Điện tử,3,"120,000 VND",0.05,App,Hoàn thành
+DH004637,2024-06-10,C0086,Đồng Nai,Áo kiểu nữ,Thời trang,5,299000,0.15,Sàn TMĐT,Hoàn thành
+DH002307,12/10/2023,C0380,TP. Hồ Chí Minh,Bàn phím cơ,Điện tử,4,1290000,10%,Website,Hoàn thành
+DH004401,2024-05-16,C0005,Đà Nẵng,Cáp USB-C,Điện tử,2,90000,0%,Sàn TMĐT,Hoàn thành
+DH003676,2024-02-24,C1121,,  Sách lập trình Python ,Sách & Văn phòng phẩm,1,239000,0.0,App,Hoàn thành
+DH002395,2023-10-24,C0510,Hải Phòng,Áo thun nam,Thời trang,2,199000,0.05,Cửa hàng,Hoàn thành
+DH006488,2024-12-15,C0851,Huế,Đầm công sở,Thời trang,5,559.000đ,0.0,App,Hoàn thành
+DH001431,2023-06-22,C0836,Hà Nội,  Truyện thiếu nhi ,Sách & Văn phòng phẩm,1,"69,000 VND",0.0,Cửa hàng,Hoàn thành
+DH002375,2023-10-22,C0304,Hải Phòng,Áo sơ mi nam,Thời trang,2,359.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH001483,2023-07-01,C0915,Đà Nẵng,Điện thoại A5,Điện tử,1,6490000,0.0,Cửa hàng,Hoàn thành
+DH004131,2024-04-15,C0299,TP. Hồ Chí Minh,Ốp lưng,Điện tử,5,120.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH002457,31/10/2023,C1132,Hải Phòng,Truyện thiếu nhi,Sách & Văn phòng phẩm,3,69000,0.0,Cửa hàng,Hoàn thành
+DH001230,2023-05-22,C1084,Đồng Nai,Cáp USB-C,Điện tử,2,90000,0%,Sàn TMĐT,Hoàn thành
+DH004753,2024-06-23,C0404,Ho Chi Minh,Chân váy,Thời trang,1,"329,000 VND",0%,Website,Hoàn thành
+DH005343,2024-08-27,C1130,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,1,159000,0.2,Sàn TMĐT,Hoàn thành
+DH004798,2024-06-29,C0241,Da Nang,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,"35,000 VND",0.0,App,Hoàn thành
+DH001513,2023-07-04,C0185,Hà Nội,Bộ dao 5 món,Gia dụng,2,450000,0.05,Website,Đổi trả
+DH001815,19-08-2023,C0902,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,2,90000,0.05,Website,Hoàn thành
+DH003578,2024-02-15,C0040,Hải Phòng,Áo thun nam,Thời trang,5,199000,0.0,App,Hoàn thành
+DH003659,2024-02-22,C0837,Cần Thơ,Dép quai ngang,Thời trang,2,"159,000 VND",0.15,Website,Hoàn thành
+DH003345,30/01/2024,C0827,Cần Thơ,Áo thun nam,Thời trang,1,199000,20%,App,Đã hủy
+DH001962,2023-09-07,C0525,Da Nang,Sổ tay A5,,2,45000,0%,Website,Hoàn thành
+DH003890,2024-03-17,C0601,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.0,Sàn TMĐT,Hoàn thành
+DH004337,08/05/2024,C0992,TP. Hồ Chí Minh,Balo laptop,Sách & Văn phòng phẩm,1,390000,0.0,App,Hoàn thành
+DH005842,2024-10-17,C0386,Đồng Nai,Sổ tay A5,Sách & Văn phòng phẩm,3,45000,10%,App,Hoàn thành
+DH001316,2023-06-04,C0536,Cần Thơ,  Bút bi (hộp 10) ,Sách & Văn phòng phẩm,2,35.000đ,0.0,Cửa hàng,Đổi trả
+DH001914,01/09/2023,C0835, hà nội,Cáp USB-C,Điện tử,3,90.000đ,0.05,App,Hoàn thành
+DH003011,2023-12-31,C0150,,Truyện thiếu nhi,Sách & Văn phòng phẩm,4,69.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH000979,2023-04-20,C1088, hà nội,Áo sơ mi nam,Thời trang,1,359000,15%,Website,Hoàn thành
+DH004321,2024-05-06,C0994,Ha Noi,Sạc nhanh 33W,Điện tử,5,290.000đ,0.0,Cửa hàng,Hoàn thành
+DH001354,10/06/2023,C1066,Huế,Chuột không dây,Điện tử,5,250000,0.0,Cửa hàng,Hoàn thành
+DH002350,2023-10-19,C0799,Sài Gòn,Áo thun nam,Thời trang,1,"199,000 VND",0.2,App,Hoàn thành
+DH001993,2023-09-10,C1094,Đồng Nai,Bàn phím cơ,Điện tử,4,1.290.000đ,5%,Cửa hàng,Hoàn thành
+DH005884,22-10-2024,C0145,Huế,Máy xay sinh tố,Gia dụng,2,790.000đ,0.05,Cửa hàng,Hoàn thành
+DH000697,2023-03-16,C0302,Hà Nội,Cây lau nhà xoay,Gia dụng,2,350.000đ,0.2,Website,Hoàn thành
+DH004968,19-07-2024,C0834,Hà Nội ,Áo thun nam,Thời trang,1,199.000đ,0.0,Website,Hoàn thành
+DH004238,2024-04-27,C0022,,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,0.1,App,Hoàn thành
+DH001036,2023-04-27,C0567,,Sách kỹ năng,Sách & Văn phòng phẩm,1,129.000đ,0.05,App,Hoàn thành
+DH002088,21-09-2023,C0625,TP. Hồ Chí Minh,Áo kiểu nữ,Thời trang,4,299.000đ,0.0,Website,Hoàn thành
+DH003975,2024-03-27,C0063,TP. Hồ Chí Minh,Áo thun nam,Thời trang,1,199.000đ,0.15,Cửa hàng,Hoàn thành
+DH003332,30-01-2024,C0589,TP. Hồ Chí Minh,Chân váy,Thời trang,2,"329,000 VND",10%,,Hoàn thành
+DH005486,11-09-2024,C0676,Bình Dương,Áo kiểu nữ,Thời trang,3,299.000đ,15%,App,Hoàn thành
+DH006284,27/11/2024,C0424,Hà Nội,Đầm công sở,Thời trang,4,559.000đ,0%,App,Hoàn thành
+DH003791,2024-03-04,C1084,Đồng Nai,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,"69,000 VND",0.0,Website,Hoàn thành
+DH001162,13/05/2023,C0764,Đà Nẵng,Balo laptop,Sách & Văn phòng phẩm,1,390.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH000802,2023-03-29,C0958,Hà Nội,Cây lau nhà xoay,Gia dụng,3,350000,0.0,Cửa hàng,Hoàn thành
+DH006112,11-11-2024,C0825,Cần Thơ,Pin dự phòng 10000mAh,Điện tử,2,450000,20%,App,Hoàn thành
+DH000379,2023-02-06,C0077,Cần Thơ,Cây lau nhà xoay,Gia dụng,2,350.000đ,0.05,Sàn TMĐT,Hoàn thành
+DH003506,08/02/2024,C0604,Hà Nội,Chân váy,Thời trang,5,329000,0.05,Sàn TMĐT,Đã hủy
+DH005929,2024-10-27,C0049,Ho Chi Minh,Điện thoại Pro X,Điện tử,1,"18,990,000 VND",0.15,Website,Hoàn thành
+DH006255,24/11/2024,C0305,Hải Phòng,Đầm công sở,Thời trang,2,559000,0.0,Website,Đã hủy
+DH004993,21/07/2024,C1146,Bình Dương,Dép quai ngang,Thời trang,2,159000,0.0,Website,Hoàn thành
+DH000886,2023-04-09,C0245, hà nội,Balo laptop,Sách & Văn phòng phẩm,2,390000,0.0,Cửa hàng,Hoàn thành
+DH005430,06-09-2024,C1167,TP. Hồ Chí Minh,Sạc nhanh 33W,Điện tử,250,290000,0.0,Sàn TMĐT,Đã hủy
+DH005788,12/10/2024,C0147,tp. hồ chí minh ,Đầm công sở,Thời trang,5,559.000đ,0.1,Website,Hoàn thành
+DH004356,2024-05-11,C1091,Ho Chi Minh,  Cây lau nhà xoay ,Gia dụng,1,350000,20%,App,Hoàn thành
+DH003933,2024-03-22,C0320,Ha Noi,Đầm công sở,Thời trang,120,"559,000 VND",0.2,Website,Hoàn thành
+DH004489,2024-05-24,C0128,Sài Gòn,Sạc nhanh 33W,Điện tử,2,290000,0.15,Cửa hàng,Hoàn thành
+DH005717,2024-10-06,C0680,TP.HCM,Nồi cơm điện 1.8L,Gia dụng,1,1190000,0.1,Website,Hoàn thành
+DH000775,26/03/2023,C0250,Đà Nẵng,Bàn phím cơ,Điện tử,1,1290000,0.0,App,Hoàn thành
+DH003330,29/01/2024,C0433,TP. Hồ Chí Minh,Áo kiểu nữ,Thời trang,2,299000,0%,Sàn TMĐT,Hoàn thành
+DH006274,2024-11-26,C0728,Hà Nội,Ốp lưng,Điện tử,1,"120,000 VND",5%,Cửa hàng,Đã hủy
+DH003375,01/02/2024,C1017,Huế,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69.000đ,20%,Website,Hoàn thành
+DH005786,2024-10-12,C0652,Hà Nội,Dép quai ngang,Thời trang,1,159000,0.05,Cửa hàng,Hoàn thành
+DH004003,31/03/2024,C0183,Hà Nội,Pin dự phòng 10000mAh,Điện tử,3,450000,0.05,App,Hoàn thành
+DH004960,18-07-2024,C0305,Hải Phòng,Robot hút bụi,Gia dụng,1,5990000,0%,Sàn TMĐT,Hoàn thành
+DH000102,11/01/2023,C0641,Hà Nội,Cáp USB-C,Điện tử,1,90000,0.0,Website,Hoàn thành
+DH005437,2024-09-06,C0826,Huế,Bộ dao 5 món,Gia dụng,3,450000,0.0,Sàn TMĐT,Hoàn thành
+DH003075,2024-01-06,C0576,HN,Áo sơ mi nam,Thời trang,4,"359,000 VND",0.0,Website,Đổi trả
+DH002833,2023-12-11,C0141,Đà Nẵng,Cáp USB-C,Điện tử,1,90.000đ,5%,Website,Hoàn thành
+DH005189,2024-08-12,C0332,Cần Thơ,Máy hút bụi cầm tay,Gia dụng,2,1590000,0.05,App,Hoàn thành
+DH006057,2024-11-07,C0284,Bình Dương,Balo laptop,,1,390.000đ,0.1,Website,Hoàn thành
+DH004914,2024-07-12,C0219,Bình Dương,Sách lập trình Python,Sách & Văn phòng phẩm,4,239.000đ,0.0,Website,Hoàn thành
+DH004029,2024-04-04,C0592,Đồng Nai,Ốp lưng,Điện tử,1,120.000đ,0%,Sàn TMĐT,Hoàn thành
+DH003776,03/03/2024,C0139,Cần Thơ,Sổ tay A5,,5,"45,000 VND",0.15,App,Hoàn thành
+DH001997,2023-09-11,C0619,Hà Nội,Quần jean nam,Thời trang,1,499.000đ,5%,Cửa hàng,Hoàn thành
+DH005222,2024-08-15,C0677,Đà Nẵng,Bút bi (hộp 10),Sách & Văn phòng phẩm,5,35000,0.0,Cửa hàng,Hoàn thành
+DH003976,2024-03-27,C0904,Hà Nội ,Điện thoại A1,Điện tử,1,3.990.000đ,0.05,Sàn TMĐT,Hoàn thành
+DH002333,2023-10-16,C0953,Hải Phòng,Balo laptop,Sách & Văn phòng phẩm,2,"390,000 VND",0.0,Cửa hàng,Hoàn thành
+DH003942,2024-03-23,C0001,đà nẵng,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,35000,0.05,Sàn TMĐT,Hoàn thành
+DH005082,02/08/2024,C0447,Đồng Nai,Máy xay sinh tố,Gia dụng,2,790000,20%,Sàn TMĐT,Hoàn thành
+DH004346,2024-05-09,C1015,Đà Nẵng,Sổ tay A5,Sách & Văn phòng phẩm,3,45.000đ,10%,Website,Hoàn thành
+DH006206,2024-11-19,C0823,đà nẵng,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35.000đ,0.15,App,Hoàn thành
+DH001586,2023-07-15,C0268,Hải Phòng,Bộ dao 5 món,Gia dụng,5,450000,0.0,Cửa hàng,Đổi trả
+DH002335,2023-10-16,C1007,TP. Hồ Chí Minh,Sách lập trình Python,Sách & Văn phòng phẩm,3,239000,0.15,Website,Hoàn thành
+DH001378,12-06-2023,C0227,TP. Hồ Chí Minh,  Bộ dao 5 món ,Gia dụng,1,450000,0%,Sàn TMĐT,Hoàn thành
+DH006012,2024-11-03,C0668,TP. Hồ Chí Minh,Máy xay sinh tố,Gia dụng,2,790.000đ,0%,App,Hoàn thành
+DH003315,2024-01-29,C0331,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,2,129000,5%,Website,Hoàn thành
+DH006580,2024-12-24,C0598,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.0,Website,Hoàn thành
+DH002683,25/11/2023,C0727,Hải Phòng,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.05,Cửa hàng,Hoàn thành
+DH003349,31/01/2024,C0841,Đà Nẵng,  Điện thoại Pro X ,Điện tử,1,18990000,0.2,Website,Hoàn thành
+DH004979,20-07-2024,C0900,Cần Thơ,Ốp lưng,Điện tử,2,120000,0.1,Sàn TMĐT,Hoàn thành
+DH004956,2024-07-18,C0157,Cần Thơ,Dép quai ngang,Thời trang,1,"159,000 VND",0.0,Cửa hàng,Đổi trả
+DH001247,2023-05-24,C0569,Nha Trang,Ốp lưng,Điện tử,5,120.000đ,0.0,Cửa hàng,Hoàn thành
+DH002355,2023-10-20,C0188,Cần Thơ,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,15%,Website,Đã hủy
+DH002208,2023-10-03,C0104,Hà Nội,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.05,Sàn TMĐT,Hoàn thành
+DH004788,28/06/2024,C0557,Hà Nội,Sạc nhanh 33W,Điện tử,3,290.000đ,0.2,Sàn TMĐT,Hoàn thành
+DH005674,01/10/2024,C0187,Cần Thơ,Sách lập trình Python,Sách & Văn phòng phẩm,2,239.000đ,0.15,Cửa hàng,Hoàn thành
+DH001563,2023-07-11,C0490,TP. Hồ Chí Minh,Sạc nhanh 33W,Điện tử,3,290.000đ,0.0,Website,Đã hủy
+DH001097,2023-05-04,C0451,Bình Dương,Dép quai ngang,Thời trang,1,159000,0.2,App,Hoàn thành
+DH001158,2023-05-13,C0531,Da Nang,Ốp lưng,Điện tử,4,120.000đ,0.1,App,Hoàn thành
+DH003472,2024-02-06,C1127,Nha Trang,Áo sơ mi nam,Thời trang,1,359.000đ,0.2,Sàn TMĐT,Đã hủy
+DH003455,05/02/2024,C0453,Ha Noi,Bộ dao 5 món,Gia dụng,4,450000,0.2,App,Hoàn thành
+DH005341,2024-08-27,C0713, hà nội,Sách lập trình Python,Sách & Văn phòng phẩm,2,239000,0.0,Cửa hàng,Hoàn thành
+DH006255,24/11/2024,C0305,Hải Phòng,Đầm công sở,Thời trang,2,559000,0.0,Website,Đã hủy
+DH001967,2023-09-08,C0355,Ha Noi,Chuột không dây,Điện tử,1,250000,15%,,Hoàn thành
+DH002105,22/09/2023,C1195,TP. Hồ Chí Minh,Sạc nhanh 33W,Điện tử,5,290000,0%,App,Hoàn thành
+DH005057,2024-07-28,C1193,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,5,90.000đ,0.0,Cửa hàng,Hoàn thành
+DH005058,29/07/2024,C1082,TP. Hồ Chí Minh,Pin dự phòng 10000mAh,Điện tử,4,450000,20%,Website,Đã hủy
+DH004417,2024-05-17,C0701,Cần Thơ,  Đầm công sở ,Thời trang,4,559000,0%,Cửa hàng,Hoàn thành
+DH000859,06/04/2023,C1150,Bình Dương,Balo laptop,,1,390.000đ,0.05,App,Đã hủy
+DH005775,10/10/2024,C0199,Nha Trang,Nồi chiên không dầu,Gia dụng,2,1.890.000đ,0.2,Cửa hàng,Hoàn thành
+DH002293,10/10/2023,C0890,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,1,45000,30%,Cửa hàng,Hoàn thành
+DH004315,05-05-2024,C0805, hà nội,Sạc nhanh 33W,Điện tử,1,290000,0%,Website,Hoàn thành
+DH001596,2023-07-16,C0594,Cần Thơ,Truyện thiếu nhi,Sách & Văn phòng phẩm,4,69.000đ,0.2,Website,Đã hủy
+DH005536,17/09/2024,C0938,Cần Thơ,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.0,App,Hoàn thành
+DH004661,15/06/2024,C0416,Hà Nội ,Chuột không dây,Điện tử,5,250000,0.0,App,Hoàn thành
+DH003691,24-02-2024,C0144,Đồng Nai,Áo thun nam,Thời trang,4,199000,20%,Website,Hoàn thành
+DH002662,2023-11-22,C0403,TP. Hồ Chí Minh,Dép quai ngang,,2,159000,0.05,Website,Hoàn thành
+DH004979,20-07-2024,C0900,Cần Thơ,Ốp lưng,Điện tử,2,120000,0.1,Sàn TMĐT,Hoàn thành
+DH002055,17-09-2023,C1180,Huế,Ốp lưng,Điện tử,4,120000,0.0,Cửa hàng,Hoàn thành
+DH001267,28/05/2023,C0702,Đồng Nai,Sổ tay A5,Sách & Văn phòng phẩm,1,"45,000 VND",0.15,Cửa hàng,Hoàn thành
+DH005159,10/08/2024,C1018,Đà Nẵng,Máy xay sinh tố,Gia dụng,1,790.000đ,0.2,Cửa hàng,Hoàn thành
+DH004502,25/05/2024,C1119,Hà Nội ,Áo kiểu nữ,Thời trang,2,299000,0%,Cửa hàng,Đã hủy
+DH004441,2024-05-20,C0532,TP. Hồ Chí Minh,Quần jean nam,Thời trang,4,499.000đ,0.05,Website,Hoàn thành
+DH003625,19/02/2024,C0229,TP. Hồ Chí Minh,Máy hút bụi cầm tay,Gia dụng,1,1590000,20%,Cửa hàng,Hoàn thành
+DH000742,2023-03-23,C0283,TP.HCM,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,0.0,,Đã hủy
+DH000872,2023-04-07,C0413,,Tai nghe không dây,Điện tử,2,890.000đ,0.0,Website,Hoàn thành
+DH000842,03/04/2023,C0996,Hà Nội ,Sổ tay A5,Sách & Văn phòng phẩm,1,"45,000 VND",15%,,Hoàn thành
+DH003270,25-01-2024,C0280,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,5%,Website,Hoàn thành
+DH000993,2023-04-22,C0508,Hà Nội,Tai nghe không dây,Điện tử,3,890000,0.0,Sàn TMĐT,Đổi trả
+DH002013,13-09-2023,C0284,Bình Dương,Balo laptop,Sách & Văn phòng phẩm,2,390.000đ,0.0,Cửa hàng,Hoàn thành
+DH001430,2023-06-21,C0705,TP. Hồ Chí Minh,Sổ tay A5,Sách & Văn phòng phẩm,3,45.000đ,0.0,Cửa hàng,Hoàn thành
+DH006036,2024-11-05,C0411, hà nội,Áo kiểu nữ,Thời trang,5,299000,0.0,Sàn TMĐT,Hoàn thành
+DH001790,15-08-2023,C0114,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.0,,Hoàn thành
+DH006609,27/12/2024,C0320,Hà Nội,Chân váy,Thời trang,1,329.000đ,0.15,App,Hoàn thành
+DH006388,07/12/2024,C1004,TP. Hồ Chí Minh,Máy xay sinh tố,Gia dụng,4,790000,0.0,App,Hoàn thành
+DH000988,21-04-2023,C0906,Đà Nẵng,Áo thun nam,Thời trang,2,199.000đ,0%,Sàn TMĐT,Hoàn thành
+DH006625,2024-12-28,C0259,Đồng Nai,Sách kỹ năng,Sách & Văn phòng phẩm,1,129.000đ,15%,Cửa hàng,Hoàn thành
+DH004564,2024-06-02,C0953,Hải Phòng,Chân váy,Thời trang,4,329000,0.0,,Hoàn thành
+DH004171,2024-04-20,C1007,,Dép quai ngang,Thời trang,,159000,0.15,App,Hoàn thành
+DH002354,2023-10-20,C0575,Đồng Nai,Sạc nhanh 33W,Điện tử,1,290000,0.0,,Hoàn thành
+DH001587,2023-07-15,C0295,Ho Chi Minh,Chân váy,Thời trang,1,329.000đ,5%,Sàn TMĐT,Hoàn thành
+DH005414,04-09-2024,C0367,Sài Gòn,Chân váy,Thời trang,1,329000,0.0,,Hoàn thành
+DH002954,24/12/2023,C0594,Cần Thơ,Máy hút bụi cầm tay,Gia dụng,5,1.590.000đ,0.15,App,Hoàn thành
+DH005053,28/07/2024,C0810,Nha Trang,Truyện thiếu nhi,,1,69000,0.0,Website,Hoàn thành
+DH006560,22-12-2024,C0552,HCM,Chuột không dây,Điện tử,4,250000,0.05,Website,Hoàn thành
+DH004509,2024-05-26,C0651,Hà Nội,Áo kiểu nữ,Thời trang,,299000,5%,Cửa hàng,Hoàn thành
+DH003166,15-01-2024,C0800,TP. Hồ Chí Minh,Áo kiểu nữ,Thời trang,4,299000,0.1,Sàn TMĐT,Hoàn thành
+DH004373,12-05-2024,C1179,Hải Phòng,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0%,Website,Hoàn thành
+DH006113,11/11/2024,C1200,Cần Thơ,Cáp USB-C,Điện tử,1,90.000đ,0.1,Cửa hàng,Hoàn thành
+DH001518,2023-07-05,C0742,Cần Thơ,Ốp lưng,Điện tử,5,120000,0.1,App,Hoàn thành
+DH003470,2024-02-06,C0305,,Sách kỹ năng,Sách & Văn phòng phẩm,2,129000,20%,Website,Đã hủy
+DH005779,2024-10-11,C0756,TP.HCM,Sổ tay A5,Sách & Văn phòng phẩm,3,45.000đ,0.1,App,Hoàn thành
+DH001860,25/08/2023,C0808,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,,35.000đ,0%,Cửa hàng,Hoàn thành
+DH006052,2024-11-06,C0925,Hà Nội,Cáp USB-C,Điện tử,2,90000,0%,App,Hoàn thành
+DH001683,29/07/2023,C0223,Quảng Ninh,Cây lau nhà xoay,Gia dụng,2,350.000đ,0.0,Website,Hoàn thành
+DH001979,2023-09-09,C0276,TP. Hồ Chí Minh,  Áo sơ mi nam ,Thời trang,4,359000,0.1,,Hoàn thành
+DH003843,12/03/2024,C0254,tp. hồ chí minh ,Sạc nhanh 33W,Điện tử,1,290000,0%,Sàn TMĐT,Hoàn thành
+DH004864,06/07/2024,C0921,Hà Nội,Bàn phím cơ,Điện tử,1,1290000,0.1,Sàn TMĐT,Hoàn thành
+DH001295,2023-06-01,C0706,Bình Dương,  Sách kỹ năng ,Sách & Văn phòng phẩm,4,129000,20%,Sàn TMĐT,Hoàn thành
+DH001868,2023-08-26,C1054,Quảng Ninh,Chuột không dây,Điện tử,,250000,0%,App,Hoàn thành
+DH002174,2023-09-29,C0276,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69000,0%,Sàn TMĐT,Hoàn thành
+DH005383,2024-09-01,C1071,Hải Phòng,Bộ dao 5 món,Gia dụng,2,450.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH001639,2023-07-21,C0573,TP. Hồ Chí Minh,Bộ dao 5 món,Gia dụng,1,450.000đ,0.0,App,Hoàn thành
+DH006375,06/12/2024,C0946,Quảng Ninh,Sách kỹ năng,Sách & Văn phòng phẩm,1,129000,0.0,,Hoàn thành
+DH003056,05-01-2024,C0621,Cần Thơ,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.0,Website,Đổi trả
+DH002678,2023-11-24,C0824,Đồng Nai,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.05,Website,Hoàn thành
+DH001158,2023-05-13,C0531,Da Nang,Ốp lưng,Điện tử,4,120.000đ,0.1,App,Hoàn thành
+DH000188,2023-01-16,C0325, hà nội,Dép quai ngang,Thời trang,1,159.000đ,0.0,App,Hoàn thành
+DH001340,2023-06-08,C0768,Đà Nẵng,Đầm công sở,Thời trang,2,559000,0.0,Sàn TMĐT,Hoàn thành
+DH004167,19/04/2024,C0263,Hà Nội,Nồi chiên không dầu,Gia dụng,2,"1,890,000 VND",0.05,App,Hoàn thành
+DH004241,2024-04-28,C1062,Da Nang,Áo thun nam,Thời trang,1,199.000đ,0.15,Website,Hoàn thành
+DH000396,08-02-2023,C0771,Cần Thơ,Cáp USB-C,Điện tử,4,90000,0.1,Sàn TMĐT,Hoàn thành
+DH005927,2024-10-27,C0836,Hà Nội,Điện thoại A5,Điện tử,1,"6,490,000 VND",0%,Website,Đã hủy
+DH004414,17-05-2024,C0136,TP. Hồ Chí Minh,Đầm công sở,Thời trang,4,"559,000 VND",0.1,App,Hoàn thành
+DH000166,2023-01-15,C1195,Sài Gòn,  Ốp lưng ,Điện tử,3,120000,10%,App,Hoàn thành
+DH001170,14/05/2023,C0498,Cần Thơ,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,0.0,Cửa hàng,Hoàn thành
+DH002201,01-10-2023,C1066,Huế,Balo laptop,Sách & Văn phòng phẩm,1,390.000đ,20%,Sàn TMĐT,Hoàn thành
+DH003237,22/01/2024,C0501,Nha Trang,Sách lập trình Python,Sách & Văn phòng phẩm,3,239000,5%,Website,Hoàn thành
+DH005667,2024-09-30,C0116,HN,Áo thun nam,Thời trang,1,"199,000 VND",0.2,Sàn TMĐT,Hoàn thành
+DH004322,06/05/2024,C0480,tp. hồ chí minh ,  Truyện thiếu nhi ,Sách & Văn phòng phẩm,1,69.000đ,0.0,Website,Hoàn thành
+DH004058,2024-04-08,C0209,Hải Phòng,Sạc nhanh 33W,Điện tử,1,290.000đ,0.15,App,Hoàn thành
+DH000564,2023-02-27,C0635,TP.HCM,Dép quai ngang,Thời trang,2,159.000đ,0%,Cửa hàng,Hoàn thành
+DH005426,2024-09-06,C0594,Cần Thơ,Đầm công sở,Thời trang,1,559.000đ,0.15,Cửa hàng,Hoàn thành
+DH004137,16-04-2024,C0261,Hà Nội,Bộ dao 5 món,Gia dụng,1,450.000đ,0.0,Cửa hàng,Hoàn thành
+DH004218,25-04-2024,C0709,Hà Nội,Máy hút bụi cầm tay,Gia dụng,1,1590000,0.1,App,Hoàn thành
+DH005650,29-09-2024,C1102,Đồng Nai,Nồi cơm điện 1.8L,Gia dụng,2,1190000,0.1,App,Hoàn thành
+DH005966,2024-10-29,C0656,Hải Phòng,  Cây lau nhà xoay ,Gia dụng,1,350.000đ,10%,Cửa hàng,Hoàn thành
+DH005180,11/08/2024,C0893,Nha Trang,Nồi chiên không dầu,Gia dụng,1,1.890.000đ,0%,Website,Hoàn thành
+DH004082,10-04-2024,C0675,TP.HCM,Truyện thiếu nhi,Sách & Văn phòng phẩm,4,69000,0.0,Cửa hàng,Hoàn thành
+DH000417,2023-02-10,C0176,Ha Noi,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35.000đ,0%,App,Hoàn thành
+DH002408,26-10-2023,C1196,Đồng Nai,Ốp lưng,Điện tử,1,120.000đ,0.2,Website,Hoàn thành
+DH004866,06-07-2024,C0182,Huế,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,15%,App,Hoàn thành
+DH001843,22-08-2023,C0487,Ha Noi,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.0,App,Hoàn thành
+DH001204,18/05/2023,C0942,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.0,App,Hoàn thành
+DH003873,2024-03-17,C1120,Hải Phòng,Nồi chiên không dầu,Gia dụng,2,1890000,0%,Website,Đã hủy
+DH001692,30/07/2023,C0960,Hà Nội,Điện thoại Pro X,Điện tử,1,18990000,0.05,Website,Hoàn thành
+DH002540,2023-11-09,C0300,Ho Chi Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,35000,0%,Cửa hàng,Đã hủy
+DH004420,2024-05-18,C0302,HN,Bút bi (hộp 10),Sách & Văn phòng phẩm,3,35.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH004646,2024-06-12,C0113,Hà Nội,Ốp lưng,Điện tử,5,120000,0.05,App,Hoàn thành
+DH005387,2024-09-01,C1183,Đồng Nai,Cáp USB-C,Điện tử,3,90.000đ,0.05,App,Hoàn thành
+DH000673,2023-03-12,C1012,Đồng Nai,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.0,Sàn TMĐT,Hoàn thành
+DH000768,25-03-2023,C0305,Hải Phòng,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69.000đ,0.1,App,Hoàn thành
+DH000558,2023-02-26,C0327,Quảng Ninh,Quần jean nam,Thời trang,3,499.000đ,0.05,App,Hoàn thành
+DH000273,2023-01-21,C0010,Đà Nẵng,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69000,10%,App,Hoàn thành
+DH000549,2023-02-26,C0342,Hải Phòng,Dép quai ngang,Thời trang,5,159000,0.1,Website,Hoàn thành
+DH002009,2023-09-12,C0793,TP. Hồ Chí Minh,Sách lập trình Python,Sách & Văn phòng phẩm,4,239.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH004133,2024-04-16,C0206,Nha Trang,Sổ tay A5,Sách & Văn phòng phẩm,2,"45,000 VND",0.0,App,Hoàn thành
+DH001946,2023-09-05,C1050,Hà Nội,Bàn phím cơ,Điện tử,2,1290000,0.0,Sàn TMĐT,Hoàn thành
+DH003700,2024-02-25,C0752,TP.HCM,Áo thun nam,Thời trang,1,"199,000 VND",0.05,Website,Đổi trả
+DH001177,2023-05-14,C0077,Cần Thơ,Sách kỹ năng,Sách & Văn phòng phẩm,1,129000,0.0,App,Hoàn thành
+DH004394,14/05/2024,C0644,Hải Phòng,Tai nghe không dây,Điện tử,1,"890,000 VND",0.0,Sàn TMĐT,Hoàn thành
+DH005816,2024-10-15,C0052,Nha Trang,Chuột không dây,Điện tử,2,250000,0.0,Cửa hàng,Hoàn thành
+DH002627,18/11/2023,C0982,,Cây lau nhà xoay,Gia dụng,1,350.000đ,0.0,App,Hoàn thành
+DH004406,16-05-2024,C0872,đà nẵng,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69000,0%,Sàn TMĐT,Hoàn thành
+DH003354,31-01-2024,C0735,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,0.2,Cửa hàng,Đã hủy
+DH002747,2023-12-02,C0709,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35.000đ,0.1,Website,Hoàn thành
+DH001104,2023-05-05,C0811,Hà Nội,Sách lập trình Python,Sách & Văn phòng phẩm,1,239000,20%,App,Hoàn thành
+DH006503,2024-12-16,C0309,Hải Phòng,Cáp USB-C,Điện tử,5,90000,0.0,Website,Hoàn thành
+DH002761,2023-12-03,C1107,TP. Hồ Chí Minh,Nồi cơm điện 1.8L,Gia dụng,2,1.190.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH005124,06/08/2024,C0584,TP. Hồ Chí Minh,Ốp lưng,Điện tử,5,120000,0.0,App,Hoàn thành
+DH002688,2023-11-25,C0302,Hà Nội,Pin dự phòng 10000mAh,Điện tử,1,450.000đ,0.05,App,Hoàn thành
+DH004198,2024-04-22,C0228,Hải Phòng,Áo thun nam,Thời trang,2,199000,0%,Sàn TMĐT,Hoàn thành
+DH006116,2024-11-11,C0492,Hà Nội,Cáp USB-C,Điện tử,1,90000,0.2,App,Hoàn thành
+DH006493,15-12-2024,C0449,Hà Nội ,Robot hút bụi,Gia dụng,,5990000,0.0,App,Hoàn thành
+DH000574,2023-02-28,C0812,,Áo thun nam,Thời trang,5,199.000đ,0%,,Hoàn thành
+DH004595,06-06-2024,C0742,Cần Thơ,Ốp lưng,Điện tử,1,120.000đ,15%,Sàn TMĐT,Hoàn thành
+DH001157,2023-05-13,C0202,Bình Dương,Ốp lưng,Điện tử,2,120000,0.0,Website,Hoàn thành
+DH003399,2024-02-02,C0686,Hải Phòng,Cây lau nhà xoay,Gia dụng,4,350000,0.0,,Hoàn thành
+DH000724,2023-03-20,C0222,TP. Hồ Chí Minh,Dép quai ngang,Thời trang,5,159000,0.05,Website,Hoàn thành
+DH000394,2023-02-08,C1179,Hải Phòng,Sách kỹ năng,Sách & Văn phòng phẩm,3,129000,0.1,Website,Hoàn thành
+DH005780,11/10/2024,C0423,Hải Phòng,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.1,Website,Hoàn thành
+DH005647,2024-09-29,C0516,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,5,35000,0%,Website,Hoàn thành
+DH004718,2024-06-19,C0268,Hải Phòng,Áo thun nam,Thời trang,1,199000,15%,Website,Hoàn thành
+DH000736,2023-03-22,C0197,Hà Nội,  Sách lập trình Python ,Sách & Văn phòng phẩm,2,239.000đ,0.0,App,Hoàn thành
+DH002944,2023-12-23,C0130,TP. Hồ Chí Minh,  Bộ dao 5 món ,Gia dụng,1,450000,0.2,App,Hoàn thành
+DH001717,2023-08-02,C0071,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,5,90.000đ,15%,Cửa hàng,Đổi trả
+DH003788,2024-03-04,C1131,Bình Dương,Sách kỹ năng,Sách & Văn phòng phẩm,5,129000,0%,Website,Hoàn thành
+DH002303,2023-10-11,C0302,Hà Nội,Giày thể thao,Thời trang,1,890000,0.0,Cửa hàng,Hoàn thành
+DH004883,08/07/2024,C0999,HN,Nồi chiên không dầu,Gia dụng,2,1.890.000đ,20%,Cửa hàng,Hoàn thành
+DH000210,2023-01-18,C0649,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,10%,,Hoàn thành
+DH004811,2024-06-30,C0713,Hà Nội ,Máy xay sinh tố,,3,790000,0.0,Sàn TMĐT,Hoàn thành
+DH002522,08/11/2023,C0962,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,"35,000 VND",0.05,Website,Hoàn thành
+DH002661,22-11-2023,C0963,HN,Cáp USB-C,Điện tử,3,90.000đ,0.2,Website,Hoàn thành
+DH004730,21-06-2024,C1044,HCM,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.15,Cửa hàng,Hoàn thành
+DH003434,2024-02-04,C0302,Hà Nội,Máy hút bụi cầm tay,Gia dụng,5,1.590.000đ,0.2,Cửa hàng,Hoàn thành
+DH001909,2023-09-01,C0077,Cần Thơ,Sách lập trình Python,Sách & Văn phòng phẩm,2,"239,000 VND",0.1,Cửa hàng,Hoàn thành
+DH004804,2024-06-30,C0038,TP.HCM,Sách kỹ năng,Sách & Văn phòng phẩm,5,129000,0.15,App,Hoàn thành
+DH002925,21-12-2023,C0226,Hải Phòng,Cây lau nhà xoay,Gia dụng,2,350000,0%,Website,Đã hủy
+DH004990,21-07-2024,C0180,Sài Gòn,Sách lập trình Python,Sách & Văn phòng phẩm,2,239000,0.15,,Hoàn thành
+DH005251,17-08-2024,C0902,TP. Hồ Chí Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69.000đ,0.0,Website,Hoàn thành
+DH004203,2024-04-23,C0739,TP. Hồ Chí Minh,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35.000đ,0.15,Website,Hoàn thành
+DH002910,2023-12-18,C0566,Cần Thơ,Máy xay sinh tố,Gia dụng,2,790000,0.1,Website,Hoàn thành
+DH005861,2024-10-19,C0171,Quảng Ninh,  Cây lau nhà xoay ,Gia dụng,1,350000,0.0,Website,Hoàn thành
+DH006181,2024-11-17,C0718,Bình Dương,Ốp lưng,Điện tử,1,120.000đ,0.1,Sàn TMĐT,Hoàn thành
+DH005754,10/10/2024,C0515,Bình Dương,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,"35,000 VND",0.3,Sàn TMĐT,Hoàn thành
+DH000387,2023-02-06,C0445,HCM,Chân váy,Thời trang,2,"329,000 VND",0.0,Website,Hoàn thành
+DH005220,2024-08-15,C1179,Hải Phòng,Sổ tay A5,Sách & Văn phòng phẩm,1,45000,0%,App,Hoàn thành
+DH003511,08/02/2024,C0666,Bình Dương,Áo kiểu nữ,Thời trang,1,299000,0%,Sàn TMĐT,Hoàn thành
+DH005119,2024-08-05,C1195,TP. Hồ Chí Minh,Đầm công sở,Thời trang,3,559000,15%,Cửa hàng,Hoàn thành
+DH001031,2023-04-27,C0332,Cần Thơ,Đầm công sở,Thời trang,4,559.000đ,0.05,Sàn TMĐT,Hoàn thành
+DH005986,2024-10-31,C0715,TP.HCM,Balo laptop,Sách & Văn phòng phẩm,3,390000,15%,App,Hoàn thành
+DH002275,2023-10-09,C0598,Hà Nội,Dép quai ngang,Thời trang,4,"159,000 VND",0.2,App,Hoàn thành
+DH003189,2024-01-17,C0591,Hà Nội ,"Laptop gaming 15""",Điện tử,1,24.990.000đ,0.2,,Hoàn thành
+DH003794,05-03-2024,C0777,Hà Nội,Bút bi (hộp 10),Sách & Văn phòng phẩm,4,"35,000 VND",15%,Sàn TMĐT,Da huy
+DH004187,21-04-2024,C1013,Đà Nẵng,Sổ tay A5,Sách & Văn phòng phẩm,1,45000,0.0,Website,Hoàn thành
+DH004444,20/05/2024,C0403,TP. Hồ Chí Minh,Sách kỹ năng,Sách & Văn phòng phẩm,4,129000,0.0,Cửa hàng,Hoàn thành
+DH003247,2024-01-23,C0836,Hà Nội,  Áo thun nam ,Thời trang,2,"199,000 VND",0.2,Cửa hàng,Hoàn thành
+DH002820,10-12-2023,C0650,Đà Nẵng,Tai nghe không dây,Điện tử,2,"890,000 VND",0.0,,Hoàn thành
+DH006262,2024-11-26,C1196,Đồng Nai,Máy xay sinh tố,Gia dụng,4,790000,0.0,Sàn TMĐT,Hoàn thành
+DH000001,2023-01-01,C0125,Nha Trang,Sổ tay A5,Sách & Văn phòng phẩm,1,45.000đ,0.0,Sàn TMĐT,Hoàn thành
+DH003900,2024-03-18,C1004,,Truyện thiếu nhi,Sách & Văn phòng phẩm,2,69.000đ,0.1,App,Đã hủy
+DH006330,2024-12-02,C0717,Nha Trang,Pin dự phòng 10000mAh,Điện tử,1,450.000đ,0.0,Cửa hàng,Hoàn thành
+DH001072,2023-05-01,C0586,Hà Nội,Áo thun nam,Thời trang,5,199000,0.1,Website,Hoàn thành
+DH005596,2024-09-24,C0095,Đồng Nai,Bút bi (hộp 10),Sách & Văn phòng phẩm,2,35000,0.1,,Hoàn thành
+DH004320,2024-05-06,C0289,Hà Nội,Sách kỹ năng,Sách & Văn phòng phẩm,1,129000,0.0,Website,Hoàn thành
+DH000867,2023-04-06,C0845,Ho Chi Minh,Truyện thiếu nhi,Sách & Văn phòng phẩm,1,69.000đ,0.0,,Hoàn thành
+DH003645,21/02/2024,C0336,Đồng Nai,Áo sơ mi nam,Thời trang,3,"359,000 VND",0.0,Cửa hàng,Hoàn thành
+DH002075,19/09/2023,C0364,HN,Pin dự phòng 10000mAh,Điện tử,2,450000,0.0,Website,Hoàn thành
+DH003395,2024-02-02,C1069,Ho Chi Minh,Máy xay sinh tố,Gia dụng,3,790000,0%,App,Đã hủy
+DH006331,2024-12-02,C0896,Hà Nội,Chân váy,Thời trang,5,329000,0.15,Cửa hàng,Hoàn thành
+DH004381,2024-05-13,C0316,Quảng Ninh,Máy xay sinh tố,Gia dụng,2,790000,0.1,Cửa hàng,Hoàn thành
+DH001368,11/06/2023,C0383,Đồng Nai,Pin dự phòng 10000mAh,Điện tử,2,"450,000 VND",0.0,App,Hoàn thành
+DH006574,23/12/2024,C1030,Cần Thơ,Máy hút bụi cầm tay,Gia dụng,3,1590000,0.0,Cửa hàng,Hoàn thành
+DH000663,11-03-2023,C0335,HN,Sách lập trình Python,Sách & Văn phòng phẩm,2,239.000đ,5%,Cửa hàng,Đã hủy
+DH003506,08/02/2024,C0604,Hà Nội,Chân váy,Thời trang,5,329000,0.05,Sàn TMĐT,Đã hủy
+DH004686,2024-06-16,C0449,Hà Nội,Chân váy,Thời trang,4,329000,5%,Sàn TMĐT,Hoàn thành
+DH002806,2023-12-08,C0986, hà nội,Sổ tay A5,Sách & Văn phòng phẩm,2,45000,0.1,Website,Hoàn thành
+DH001682,2023-07-29,C0149,Hải Phòng,Bút bi (hộp 10),Sách & Văn phòng phẩm,,35000,0.2,Cửa hàng,Hoàn thành
+DH000039,2023-01-07,C0797,Đà Nẵng,Cây lau nhà xoay,Gia dụng,5,350000,0.15,Cửa hàng,Hoàn thành
+DH003675,2024-02-24,C0409,HCM,Sạc nhanh 33W,Điện tử,5,290000,0%,Website,Hoàn thành
+DH002279,2023-10-10,C0725,Quảng Ninh,  Áo sơ mi nam ,,1,359000,10%,Sàn TMĐT,Hoàn thành
+DH002271,09/10/2023,C0631,Đà Nẵng,Cây lau nhà xoay,Gia dụng,1,350000,0.0,Website,Hoàn thành
+DH000970,2023-04-19,C0946,Quảng Ninh,Nồi cơm điện 1.8L,Gia dụng,,1190000,0%,Sàn TMĐT,Hoàn thành
+DH000609,04/03/2023,C0421,TP. Hồ Chí Minh,Cáp USB-C,Điện tử,2,90000,0.15,App,Hoàn thành
+DH000882,2023-04-09,C0328,TP. Hồ Chí Minh,Giày thể thao,Thời trang,4,890.000đ,0.1,App,Hoàn thành
+DH001215,2023-05-19,C0793,TP. Hồ Chí Minh,Ốp lưng,Điện tử,3,120.000đ,0.0,Cửa hàng,Hoàn thành
+DH002588,2023-11-12,C0077,Cần Thơ,Máy hút bụi cầm tay,Gia dụng,3,1.590.000đ,20%,Sàn TMĐT,Hoàn thành
+DH000356,03-02-2023,C0518,Hải Phòng,  Ốp lưng ,Điện tử,1,120.000đ,0.05,App,Hoàn thành
+DH005317,2024-08-23,C0628,Da Nang,Sạc nhanh 33W,Điện tử,1,290000,0%,Sàn TMĐT,Hoàn thành
+DH001974,2023-09-09,C1062,Đà Nẵng,Truyện thiếu nhi,Sách & Văn phòng phẩm,3,69000,0.1,Sàn TMĐT,Hoàn thành
+DH003731,28-02-2024,C0950,Hà Nội,Áo sơ mi nam,Thời trang,1,359000,0.0,Sàn TMĐT,Hoàn thành
+DH006314,2024-12-01,C0889,,Bút bi (hộp 10),Sách & Văn phòng phẩm,1,35000,10%,Cửa hàng,Hoàn thành

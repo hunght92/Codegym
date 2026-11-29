@@ -1,0 +1,34 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+P001,Điện thoại A1,Điện tử,Điện thoại,3990000,3401000
+P002,Điện thoại A5,Điện tử,Điện thoại,6490000,5832000
+P003,Điện thoại Pro X,Điện tử,Điện thoại,18990000,16883000
+P004,Tai nghe không dây,Điện tử,Phụ kiện,890000,748000
+P005,Sạc nhanh 33W,Điện tử,Phụ kiện,290000,238000
+P006,Ốp lưng,Điện tử,Phụ kiện,120000,109000
+P007,Cáp USB-C,Điện tử,Phụ kiện,90000,82000
+P008,Pin dự phòng 10000mAh,Điện tử,Phụ kiện,450000,406000
+P009,"Laptop văn phòng 14""",Điện tử,Máy tính,12490000,11042000
+P010,"Laptop gaming 15""",Điện tử,Máy tính,24990000,22567000
+P011,Chuột không dây,Điện tử,Máy tính,250000,215000
+P012,Bàn phím cơ,Điện tử,Máy tính,1290000,1107000
+P013,Nồi cơm điện 1.8L,Gia dụng,Nhà bếp,1190000,937000
+P014,Nồi chiên không dầu,Gia dụng,Nhà bếp,1890000,1384000
+P015,Máy xay sinh tố,Gia dụng,Nhà bếp,790000,632000
+P016,Bộ dao 5 món,Gia dụng,Nhà bếp,450000,335000
+P017,Robot hút bụi,Gia dụng,Dọn dẹp,5990000,4091000
+P018,Máy hút bụi cầm tay,Gia dụng,Dọn dẹp,1590000,1119000
+P019,Cây lau nhà xoay,Gia dụng,Dọn dẹp,350000,255000
+P020,Áo thun nam,Thời trang,Nam,199000,106000
+P021,Quần jean nam,Thời trang,Nam,499000,279000
+P022,Áo sơ mi nam,Thời trang,Nam,359000,184000
+P023,Đầm công sở,Thời trang,Nữ,559000,304000
+P024,Áo kiểu nữ,Thời trang,Nữ,299000,127000
+P025,Chân váy,Thời trang,Nữ,329000,183000
+P026,Giày thể thao,Thời trang,Giày dép,890000,485000
+P027,Dép quai ngang,Thời trang,Giày dép,159000,70000
+P028,Sách kỹ năng,Sách & Văn phòng phẩm,Sách,129000,92000
+P029,Sách lập trình Python,Sách & Văn phòng phẩm,Sách,239000,170000
+P030,Truyện thiếu nhi,Sách & Văn phòng phẩm,Sách,69000,51000
+P031,Sổ tay A5,Sách & Văn phòng phẩm,Văn phòng phẩm,45000,31000
+P032,Bút bi (hộp 10),Sách & Văn phòng phẩm,Văn phòng phẩm,35000,25000
+P033,Balo laptop,Sách & Văn phòng phẩm,Văn phòng phẩm,390000,240000
